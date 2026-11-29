@@ -2,48 +2,71 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Diagnóstico | DOT para VETEC</title>
-    <link rel="stylesheet" href="apresentacao.css">
-    <script defer src="slides-config.js"></script>
-    <script defer src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico | Aether</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="vetec-deck">
-    <div class="deck-frame">
-        <header class="deck-header">
-            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
-                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
-            </a>
-            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
-            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
-        </header>
+<body>
+    <nav class="side-nav"></nav>
 
-        <main id="conteudo" class="deck-content">
-            <p class="deck-kicker">O que ouvimos</p>
-            <h1>Onde uma OS perde visibilidade?</h1>
-            <p class="deck-intro">Os pontos abaixo orientam a primeira conversa. Vamos confirmar com a equipe onde cada problema aparece e quais exceções precisam entrar no piloto.</p>
+    <section class="container hidden problem-section">
 
-            <ul class="deck-cards" aria-label="Pontos desta tela">
-                <li>
-                    <h2>Informações em vários lugares</h2>
-                    <p>Planilhas e conversas apoiam a rotina. Queremos entender onde ficam a versão aprovada, as alterações e o histórico da OS.</p>
-                </li>
-                <li>
-                    <h2>Planejamento e materiais</h2>
-                    <p>Quando o PCP reorganiza a semana, onde a equipe confere se material, pessoas e máquinas estarão disponíveis?</p>
-                </li>
-                <li>
-                    <h2>Situação da produção</h2>
-                    <p>Que informações a fábrica já registra e o que a gestão precisa consultar para agir enquanto a OS está aberta?</p>
-                </li>
-            </ul>
-        </main>
+        <div style="text-align: center; margin-bottom: 3rem; width: 100%;">
+            <h2 class="title-section" style="border: none; padding: 0; display: inline-block;">
+                <i class="fa-solid fa-triangle-exclamation" style="color: var(--danger-red);"></i> Onde uma OS perde visibilidade?
+            </h2>
+            <p class="subtitle" style="padding: 0; margin-top: 0.5rem;">Pontos que queremos confirmar com a equipe da VETEC na primeira oficina.</p>
+        </div>
 
-        <nav class="deck-footer" aria-label="Anterior e próxima">
-            <a href="index.html">← Anterior</a>
-            <span class="deck-counter">Tela 2 de 8</span>
-            <a class="deck-next" href="slide-consultoria-capacitacao.html">Próxima →</a>
-        </nav>
-    </div>
+        <!-- Grid de Problemas -->
+        <div class="problem-grid">
+
+            <!-- Problema 1 -->
+            <div class="problem-card">
+                <div class="problem-header">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <h3>Revisões de engenharia</h3>
+                </div>
+                <p>Como a fábrica sabe qual desenho está aprovado para a OS?</p>
+                <div class="problem-impact">
+                    <i class="fa-solid fa-arrow-trend-down"></i> Validar quem aprova alterações e onde fica o histórico.
+                </div>
+            </div>
+
+            <!-- Problema 2 -->
+            <div class="problem-card">
+                <div class="problem-header">
+                    <i class="fa-solid fa-eye-slash"></i>
+                    <h3>Materiais e planejamento</h3>
+                </div>
+                <p>Quando o PCP muda a programação, como confere a disponibilidade de materiais?</p>
+                <div class="problem-impact">
+                    <i class="fa-solid fa-money-bill-wave"></i> Validar como estoque e compras atendem cada OS.
+                </div>
+            </div>
+
+            <!-- Problema 3 -->
+            <div class="problem-card">
+                <div class="problem-header">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <h3>Decisões e acompanhamento</h3>
+                </div>
+                <p>Onde ficam as decisões que hoje passam por conversas e planilhas?</p>
+                <div class="problem-impact">
+                    <i class="fa-solid fa-bug"></i> Validar quem registra a decisão e avisa a próxima área.
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Frase de Fechamento -->
+        <div class="problem-quote">
+            <p>A primeira oficina parte de uma OS representativa e das exceções que a equipe encontra na prática.</p>
+        </div>
+
+    </section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

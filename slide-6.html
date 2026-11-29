@@ -2,50 +2,145 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Escopo do piloto | DOT para VETEC</title>
-    <link rel="stylesheet" href="apresentacao.css">
-    <script defer src="slides-config.js"></script>
-    <script defer src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap | Aether</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="vetec-deck">
-    <div class="deck-frame">
-        <header class="deck-header">
-            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
-                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
-            </a>
-            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
-            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
-        </header>
+<body>
+    <nav class="side-nav"></nav>
 
-        <main id="conteudo" class="deck-content">
-            <p class="deck-kicker">Primeira entrega</p>
-            <h1>O que o piloto precisa demonstrar</h1>
-            <p class="deck-intro">Uma OS representativa percorre o fluxo com os dados e papéis que a VETEC aprovar. A base do ERP será avaliada pela capacidade de sustentar esse caso.</p>
-
-            <ul class="deck-cards" aria-label="Pontos desta tela">
-                <li>
-                    <h2>Registro único da OS</h2>
-                    <p>A equipe localiza o orçamento aprovado, o desenho vigente, o status e o responsável pela próxima ação.</p>
-                </li>
-                <li>
-                    <h2>Planejamento verificável</h2>
-                    <p>O PCP consegue revisar a programação. Compras e estoque conseguem identificar a necessidade e o atendimento vinculados à OS.</p>
-                </li>
-                <li>
-                    <h2>Fechamento comparável</h2>
-                    <p>A equipe recupera horas e materiais registrados e consegue explicar os desvios entre o previsto e o realizado.</p>
-                </li>
-            </ul>
-
-            <p class="deck-note">A VETEC valida o piloto com os responsáveis antes de ampliar o fluxo para outras ordens.</p>
-        </main>
-
-        <nav class="deck-footer" aria-label="Anterior e próxima">
-            <a href="slide-5.html">← Anterior</a>
-            <span class="deck-counter">Tela 5 de 8</span>
-            <a class="deck-next" href="slide-dashboard.html">Próxima →</a>
-        </nav>
+    <section id="roadmap" class="container v73-road-section">
+    <div class="vetec-slide-top v73-head">
+        <div>
+            <span class="mono-kicker"><i class="fa-solid fa-route"></i> ETAPAS DO PILOTO • MÉTODO DOT</span>
+            <h2 class="title-section"><i class="fa-solid fa-map-location-dot"></i> Como vamos testar uma OS</h2>
+            <p class="subtitle">A base do ERP será avaliada em um caso de referência com os dados, papéis e critérios que a VETEC aprovar.</p>
+        </div>
+        <div class="vetec-kpi-strip">
+            <div class="vetec-kpi-box">
+                <span class="tel-label">PRIMEIRO CASO</span>
+                <span class="tel-value">Uma OS</span>
+            </div>
+            <div class="vetec-kpi-box">
+                <span class="tel-label">PRÓXIMA ETAPA</span>
+                <span class="tel-value success">Após o aceite</span>
+            </div>
+        </div>
     </div>
+
+    <!-- TRILHA DE 5 FASES -->
+    <div class="v73-track-wrap">
+        <div class="v73-progress-line" aria-hidden="true">
+            <span class="v73-progress-glow"></span>
+        </div>
+
+        <div class="v73-grid" data-v73-phases>
+            <!-- FASE 01 -->
+            <button type="button" class="v73-card v73-card-accent active" data-v73-idx="0">
+                <div class="v73-node-row">
+                    <span class="v73-step-badge">01</span>
+                    <span class="v73-time"><i class="fa-regular fa-calendar"></i> Oficina</span>
+                </div>
+                <div class="v73-ico"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                <h3>Entender o fluxo</h3>
+                <ul class="v73-bullets">
+                    <li>Selecionar uma OS representativa</li>
+                    <li>Mapear responsáveis e aprovações</li>
+                    <li>Registrar exceções com as áreas</li>
+                </ul>
+                <div class="v73-deliver"><i class="fa-solid fa-flag"></i> Fluxo para revisar</div>
+            </button>
+
+            <!-- FASE 02 -->
+            <button type="button" class="v73-card" data-v73-idx="1">
+                <div class="v73-node-row">
+                    <span class="v73-step-badge">02</span>
+                    <span class="v73-time"><i class="fa-regular fa-calendar"></i> Dados</span>
+                </div>
+                <div class="v73-ico"><i class="fa-solid fa-database"></i></div>
+                <h3>Preparar o caso</h3>
+                <ul class="v73-bullets">
+                    <li>Organizar o orçamento aprovado</li>
+                    <li>Identificar o desenho vigente</li>
+                    <li>Conferir os dados da programação</li>
+                </ul>
+                <div class="v73-deliver"><i class="fa-solid fa-flag"></i> Dados de referência</div>
+            </button>
+
+            <!-- FASE 03 -->
+            <button type="button" class="v73-card" data-v73-idx="2">
+                <div class="v73-node-row">
+                    <span class="v73-step-badge">03</span>
+                    <span class="v73-time"><i class="fa-regular fa-calendar"></i> Protótipo</span>
+                </div>
+                <div class="v73-ico"><i class="fa-solid fa-gears"></i></div>
+                <h3>Planejar a OS</h3>
+                <ul class="v73-bullets">
+                    <li>Revisar equipe, máquina e prazo</li>
+                    <li>Consultar disponibilidade de materiais</li>
+                    <li>Vincular requisições à OS</li>
+                </ul>
+                <div class="v73-deliver"><i class="fa-solid fa-flag"></i> Planejamento verificável</div>
+            </button>
+
+            <!-- FASE 04 -->
+            <button type="button" class="v73-card" data-v73-idx="3">
+                <div class="v73-node-row">
+                    <span class="v73-step-badge">04</span>
+                    <span class="v73-time"><i class="fa-regular fa-calendar"></i> Teste</span>
+                </div>
+                <div class="v73-ico"><i class="fa-solid fa-industry"></i></div>
+                <h3>Executar e conferir</h3>
+                <ul class="v73-bullets">
+                    <li>Apontar etapa, horas e consumo</li>
+                    <li>Registrar impedimentos e inspeção</li>
+                    <li>Comparar previsto e realizado</li>
+                </ul>
+                <div class="v73-deliver"><i class="fa-solid fa-flag"></i> Desvios explicados</div>
+            </button>
+
+            <!-- FASE 05 -->
+            <button type="button" class="v73-card" data-v73-idx="4">
+                <div class="v73-node-row">
+                    <span class="v73-step-badge">05</span>
+                    <span class="v73-time"><i class="fa-regular fa-calendar"></i> Aceite</span>
+                </div>
+                <div class="v73-ico ico-green"><i class="fa-solid fa-rocket"></i></div>
+                <h3>Validar o piloto</h3>
+                <ul class="v73-bullets">
+                    <li>Revisar os critérios combinados</li>
+                    <li>Ajustar e capacitar por função</li>
+                    <li>Priorizar a próxima etapa</li>
+                </ul>
+                <div class="v73-deliver deliver-green"><i class="fa-solid fa-flag-checkered"></i> Decisão da VETEC</div>
+            </button>
+        </div>
+    </div>
+
+    <!-- BARRA INFERIOR INTERATIVA: DETALHE DA FASE SELECIONADA -->
+    <div class="v73-detail-bar">
+        <div class="v73-detail-col v73-detail-phase">
+            <span class="mono-accent" id="v73-d-tag">ETAPA 01 • OFICINA</span>
+            <strong id="v73-d-title">Oficina de processos</strong>
+        </div>
+
+        <div class="v73-detail-divider"></div>
+
+        <div class="v73-detail-col">
+            <span><i class="fa-solid fa-bullseye"></i> O QUE ACONTECE NA PRÁTICA</span>
+            <p id="v73-d-what">Percorremos a OS com a equipe para entender como cada decisão acontece.</p>
+        </div>
+
+        <div class="v73-detail-divider"></div>
+
+        <div class="v73-detail-col v73-detail-vetec">
+            <span><i class="fa-solid fa-handshake"></i> PARTICIPAÇÃO DA VETEC</span>
+            <p id="v73-d-vetec">André e as áreas confirmam o fluxo atual e as exceções.</p>
+        </div>
+    </div>
+</section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

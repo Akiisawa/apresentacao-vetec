@@ -2,46 +2,111 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Abertura | DOT para VETEC</title>
-    <link rel="stylesheet" href="apresentacao.css">
-    <script defer src="slides-config.js"></script>
-    <script defer src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOT — Design, Operação e Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="vetec-deck">
-    <div class="deck-frame">
-        <header class="deck-header">
-            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
-                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
-            </a>
-            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
-            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+<body class="dot-theme-page dot-preloading">
+    <!-- PRELOADER EXCLUSIVO DOT -->
+    <div id="dot-preloader" class="dot-preloader" role="status" aria-label="Carregando apresentação">
+        <div class="dot-pre-inner">
+            <div class="dot-pre-logo"><svg class="dot-emblem-svg" viewBox="0 0 100 116" fill="currentColor" aria-hidden="true">
+    <path d="M 0.0 45.2 L 0.0 87.0 L 49.2 115.5 L 51.4 115.2 L 79.3 73.4 L 71.8 60.7 L 47.7 98.1 L 14.6 78.6 L 14.6 69.0 Z"/>
+    <path d="M 52.9 21.4 L 52.0 23.2 L 85.8 78.0 L 74.9 85.4 L 58.5 110.8 L 99.1 87.3 L 99.4 75.2 L 74.3 33.4 Z"/>
+    <path d="M 41.8 4.3 L 0.0 28.8 L 0.0 39.0 L 25.7 81.7 L 46.7 94.1 L 47.7 92.0 L 13.9 37.2 L 25.1 30.0 Z"/>
+    <path d="M 48.3 0.6 L 20.4 42.4 L 27.9 54.5 L 52.6 17.3 L 85.4 36.8 L 85.4 46.4 L 100.0 70.6 L 100.0 29.1 L 51.4 0.3 Z"/>
+</svg></div>
+            <div class="dot-pre-wordmark">DOT</div>
+            <div class="dot-pre-bar"><span></span></div>
+            <div class="dot-pre-sub">DESIGN, OPERAÇÃO E TECNOLOGIA</div>
+        </div>
+    </div>
+
+    <nav class="side-nav"></nav>
+
+    <section id="dot-apresentacao" class="container dot81-stage">
+        <!-- MARCA DOT CENTRALIZADA -->
+        <header class="dot81-hero dot81-reveal" style="--d: 0.05s">
+            <div class="dot81-emblem"><svg class="dot-emblem-svg" viewBox="0 0 100 116" fill="currentColor" aria-hidden="true">
+    <path d="M 0.0 45.2 L 0.0 87.0 L 49.2 115.5 L 51.4 115.2 L 79.3 73.4 L 71.8 60.7 L 47.7 98.1 L 14.6 78.6 L 14.6 69.0 Z"/>
+    <path d="M 52.9 21.4 L 52.0 23.2 L 85.8 78.0 L 74.9 85.4 L 58.5 110.8 L 99.1 87.3 L 99.4 75.2 L 74.3 33.4 Z"/>
+    <path d="M 41.8 4.3 L 0.0 28.8 L 0.0 39.0 L 25.7 81.7 L 46.7 94.1 L 47.7 92.0 L 13.9 37.2 L 25.1 30.0 Z"/>
+    <path d="M 48.3 0.6 L 20.4 42.4 L 27.9 54.5 L 52.6 17.3 L 85.4 36.8 L 85.4 46.4 L 100.0 70.6 L 100.0 29.1 L 51.4 0.3 Z"/>
+</svg></div>
+            <h1 class="dot81-title">DOT</h1>
+            <span class="dot81-sub">DESIGN, OPERAÇÃO E TECNOLOGIA</span>
+            <p class="dot81-tagline">Processos e gestão integrada para a VETEC. Vamos desenhar e testar juntos o fluxo de uma ordem de serviço.</p>
         </header>
 
-        <main id="conteudo" class="deck-content deck-cover">
-            <p class="deck-kicker">Proposta para a VETEC</p>
-            <h1>Processos e gestão integrada para a VETEC</h1>
-            <p class="deck-intro">A DOT propõe trabalhar com a equipe da VETEC para desenhar um fluxo de ordem de serviço e transformá-lo em um piloto que o time possa testar no dia a dia.</p>
+        <!-- RESPONSÁVEIS (PAULO HENRIQUE & ELIAS GABRIEL) -->
+        <div class="dot81-team-wrap dot81-reveal" style="--d: 0.18s">
+            <div class="dot81-divider">
+                <span></span>
+                <small>EQUIPE DE PROJETO DOT</small>
+                <span></span>
+            </div>
 
-            <ul class="deck-cards" aria-label="Pontos desta tela">
-                <li>
-                    <h2>Começar pelo processo</h2>
-                    <p>Entender como o trabalho acontece hoje, quem decide e o que cada área precisa receber para seguir.</p>
-                </li>
-                <li>
-                    <h2>Testar com uma OS</h2>
-                    <p>Usar um caso representativo para validar o fluxo antes de ampliar a implantação.</p>
-                </li>
-            </ul>
+            <div class="dot81-grid">
+                <article class="dot81-card">
+                <div class="dot81-card-head">
+                    <div class="dot81-avatar">PH</div>
+                    <div class="dot81-id">
+                        <h3>Paulo Henrique</h3>
+                        <p>Equipe de projeto DOT</p>
+                    </div>
+                </div>
+                <div class="dot81-tags"><span>Oficinas</span><span>Protótipos</span><span>Testes em equipe</span></div>
+            </article>
+                <article class="dot81-card">
+                <div class="dot81-card-head">
+                    <div class="dot81-avatar">EG</div>
+                    <div class="dot81-id">
+                        <h3>Elias Gabriel</h3>
+                        <p>Equipe de projeto DOT</p>
+                    </div>
+                </div>
+                <div class="dot81-tags"><span>Processos</span><span>Operação industrial</span><span>Implantação</span></div>
+            </article>
+            </div>
+        </div>
 
-            <p class="deck-note">A VETEC conduz as decisões de processo. A DOT ajuda a documentá-las e a testá-las no sistema.</p>
-        </main>
+        <!-- AÇÃO DE ENTRADA -->
+        <footer class="dot81-footer dot81-reveal" style="--d: 0.30s">
+            <a href="slide-3.html" class="dot-next-btn">
+                <span>Iniciar Apresentação</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </footer>
+    </section>
 
-        <nav class="deck-footer" aria-label="Anterior e próxima">
-            <span></span>
-            <span class="deck-counter">Tela 1 de 8</span>
-            <a class="deck-next" href="slide-3.html">Começar →</a>
-        </nav>
-    </div>
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+    <script>
+        (function initDotPreloader() {
+            const pre = document.getElementById('dot-preloader');
+            if (!pre) return;
+
+            let fechado = false;
+            const fechar = () => {
+                if (fechado) return;
+                fechado = true;
+                pre.classList.add('is-done');
+                document.body.classList.remove('dot-preloading');
+                document.body.classList.add('dot-ready');
+                setTimeout(() => pre.remove(), 650);
+            };
+
+            // Encerra automaticamente após a animação
+            const timer = setTimeout(fechar, 1400);
+
+            // Clique ou tecla pula imediatamente se precisar acelerar na apresentação
+            const pular = () => {
+                clearTimeout(timer);
+                fechar();
+            };
+            pre.addEventListener('click', pular, { once: true });
+            window.addEventListener('keydown', pular, { once: true });
+        })();
+    </script>
 </body>
 </html>

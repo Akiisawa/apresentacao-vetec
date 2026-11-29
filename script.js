@@ -19,9 +19,6 @@ document.addEventListener("DOMContentLoaded", function() {
             link.href = slide.file;
             link.className = 'nav-dot' + (idx === indexAtual ? ' active' : '');
             link.setAttribute('data-label', slide.label);
-            link.setAttribute('aria-label', slide.label);
-            link.title = slide.label;
-            if (idx === indexAtual) link.setAttribute('aria-current', 'page');
             sideNav.appendChild(link);
         });
     }
@@ -48,8 +45,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // 2. Navegação por Setas do Teclado (100% guiada por slides-config.js)
     window.addEventListener('keydown', function(e) {
-        if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey ||
-            ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+        if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
 
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
             window.nextSlide();
@@ -61,8 +57,6 @@ document.addEventListener("DOMContentLoaded", function() {
             window.location.href = slidesAtivos[slidesAtivos.length - 1].file;
         }
     });
-
-    if (document.body.classList.contains('vetec-deck')) return;
 
     // 3. Lógica do Simulador HMI (suporta slide dedicado via data-mode="chaos" ou data-mode="erp")
     const ecoCanvas = document.getElementById('ecosystemCanvas');
@@ -263,11 +257,11 @@ document.addEventListener("DOMContentLoaded", function() {
     if (!document.querySelector('.v6-brand-watermark')) {
         const badge = document.createElement('div');
         badge.className = 'v6-brand-watermark';
-        badge.innerHTML = '<svg class="dot-svg-icon" viewBox="0 0 100 116" fill="currentColor" aria-hidden="true"><path d="M 0.0 45.2 L 0.0 87.0 L 49.2 115.5 L 51.4 115.2 L 79.3 73.4 L 71.8 60.7 L 47.7 98.1 L 14.6 78.6 L 14.6 69.0 Z"/> <path d="M 52.9 21.4 L 52.0 23.2 L 85.8 78.0 L 74.9 85.4 L 58.5 110.8 L 99.1 87.3 L 99.4 75.2 L 74.3 33.4 Z"/> <path d="M 41.8 4.3 L 0.0 28.8 L 0.0 39.0 L 25.7 81.7 L 46.7 94.1 L 47.7 92.0 L 13.9 37.2 L 25.1 30.0 Z"/> <path d="M 48.3 0.6 L 20.4 42.4 L 27.9 54.5 L 52.6 17.3 L 85.4 36.8 L 85.4 46.4 L 100.0 70.6 L 100.0 29.1 L 51.4 0.3 Z"/></svg><span class="dot-mark">DOT</span><span class="sep">|</span><span class="prod-mark">Aether</span>';
+        badge.innerHTML = '<svg class="dot-svg-icon" viewBox="0 0 100 116" fill="currentColor" aria-hidden="true"><path d="M 0.0 45.2 L 0.0 87.0 L 49.2 115.5 L 51.4 115.2 L 79.3 73.4 L 71.8 60.7 L 47.7 98.1 L 14.6 78.6 L 14.6 69.0 Z"/> <path d="M 52.9 21.4 L 52.0 23.2 L 85.8 78.0 L 74.9 85.4 L 58.5 110.8 L 99.1 87.3 L 99.4 75.2 L 74.3 33.4 Z"/> <path d="M 41.8 4.3 L 0.0 28.8 L 0.0 39.0 L 25.7 81.7 L 46.7 94.1 L 47.7 92.0 L 13.9 37.2 L 25.1 30.0 Z"/> <path d="M 48.3 0.6 L 20.4 42.4 L 27.9 54.5 L 52.6 17.3 L 85.4 36.8 L 85.4 46.4 L 100.0 70.6 L 100.0 29.1 L 51.4 0.3 Z"/></svg><span class="dot-mark">DOT</span><span class="sep">|</span><span class="prod-mark">VETEC</span>';
         document.body.appendChild(badge);
     }
 
-    document.title = 'Aether by DOT — Proposta Executiva | VETEC Engenharia Industrial';
+    document.title = 'Proposta DOT | VETEC Engenharia Industrial';
 
     document.addEventListener('click', (event) => {
         const btn = event.target.closest('[data-v6-target]');
@@ -548,34 +542,34 @@ document.addEventListener("DOMContentLoaded", function() {
 (function initRoadmapV73() {
     const FASES = [
         {
-            tag: 'FASE 01 • MÊS 1',
-            title: 'Imersão na Operação & Desenho Sob Medida',
-            what: 'Acompanhamos o fluxo real de orçamento, compras e chão de fábrica antes de codar cada tela — garantindo que o Aether fale a língua da VETEC.',
-            vetec: 'Envio da base de XMLs/NF-e históricas e alinhamentos curtos com os responsáveis de cada setor.'
+            tag: 'ETAPA 01 • OFICINA',
+            title: 'Oficina de processos',
+            what: 'Percorremos a OS com a equipe para entender como cada decisão acontece.',
+            vetec: 'André e as áreas confirmam o fluxo atual e as exceções.'
         },
         {
-            tag: 'FASE 02 • MÊS 2',
-            title: 'Infraestrutura Cloud & Saneamento da Base',
-            what: 'Provisionamos o ambiente seguro na nuvem, eliminamos duplicidades das planilhas atuais e estruturamos clientes, fornecedores, insumos e equipes.',
-            vetec: 'Validação das planilhas atuais de cadastro e definição dos níveis de permissão por usuário.'
+            tag: 'ETAPA 02 • DADOS',
+            title: 'Preparação dos dados',
+            what: 'Reunimos as referências da OS e identificamos os dados obrigatórios para o teste.',
+            vetec: 'A VETEC indica quais registros podem ser usados no piloto.'
         },
         {
-            tag: 'FASE 03 • MESES 3–4',
-            title: 'Ciclo Comercial, OS & Inteligência de Supply',
-            what: 'Orçamentos viram Ordens de Serviço em 1 clique, compras importam XML de NF-e automaticamente e o motor de Supply aponta onde negociar melhor.',
-            vetec: 'Uso assistido das equipes de Orçamento, Engenharia e Compras em obras reais.'
+            tag: 'ETAPA 03 • PROTÓTIPO',
+            title: 'Planejamento e materiais',
+            what: 'O protótipo mostra como revisar o plano e acompanhar materiais vinculados à OS.',
+            vetec: 'PCP, estoque e compras testam o fluxo e apontam as lacunas.'
         },
         {
-            tag: 'FASE 04 • MESES 5–6',
-            title: 'Chão de Fábrica, RH & Custos Reais por OS',
-            what: 'Tablets no galpão registram horas reais de usinagem e solda, RH controla NRs/ASOs e o Financeiro passa a mostrar a margem real de cada obra.',
-            vetec: 'Teste piloto de apontamento com líderes de produção e validação do fluxo financeiro.'
+            tag: 'ETAPA 04 • TESTE',
+            title: 'Execução e fechamento',
+            what: 'A equipe registra a execução e confere os desvios de horas e materiais no fechamento.',
+            vetec: 'A operação valida se os registros ajudam a entender o que aconteceu na OS.'
         },
         {
-            tag: 'FASE 05 • MESES 7–8 + 90 DIAS',
-            title: 'Capacitação Completa, Virada & Operação Assistida',
-            what: 'Liberamos o painel mobile da diretoria, concluímos o treinamento prático por trilha e acompanhamos a operação de perto por 90 dias após o Go-Live.',
-            vetec: 'Participação da equipe nas trilhas de treinamento e reuniões quinzenais de ajuste fino.'
+            tag: 'ETAPA 05 • ACEITE',
+            title: 'Aceite e próximos passos',
+            what: 'Consolidamos o que funcionou, o que precisa de ajuste e quais expansões fazem sentido.',
+            vetec: 'A VETEC decide se o piloto pode avançar e define as próximas prioridades.'
         }
     ];
 

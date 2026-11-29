@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RH &amp; SST | Aether</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section class="container hidden">
+        
+        <div class="vetec-slide-top">
+            <div>
+                <span class="mono-kicker">// MÓDULO DE GESTÃO DE PESSOAS &amp; SST</span>
+                <h2 class="title-section" style="border: none; padding: 0; font-size: 2.3rem; margin-top: 0.4rem; margin-bottom: 0.3rem;">
+                    <i class="fa-solid fa-users-gear"></i> RH Industrial &amp; Mobilização
+                </h2>
+                <p class="subtitle" style="padding: 0; margin-bottom: 0;">Controle documental de equipe, conformidade de NRs e custo real de homem-hora (HH) por OS.</p>
+            </div>
+            <div class="vetec-kpi-strip">
+                <div class="vetec-kpi-box">
+                    <span class="tel-label">CONFORMIDADE NRs</span>
+                    <span class="tel-value success">98,4%</span>
+                </div>
+                <div class="vetec-kpi-box">
+                    <span class="tel-label">LIBERADOS P/ OBRA</span>
+                    <span class="tel-value">42 / 44</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="rh-layout">
+            
+            <!-- Coluna Esquerda: 4 Pilares do Módulo RH -->
+            <div class="rh-pillars">
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-id-card-clip"></i></div>
+                    <div>
+                        <h4>Zero Bloqueio em Portaria</h4>
+                        <p>Centraliza ASO, integração, CNH, certificados de NRs e fichas de EPI. Gera o dossiê completo em PDF com um clique.</p>
+                    </div>
+                </div>
+
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-bell"></i></div>
+                    <div>
+                        <h4>Semáforo de Vencimentos</h4>
+                        <p>Alertas automáticos com <strong>60, 30 e 15 dias</strong> de antecedência para exames periódicos e reciclagens obrigatórias.</p>
+                    </div>
+                </div>
+
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                    <div>
+                        <h4>Apropriação de Horas na OS</h4>
+                        <p>Conecta ponto, horas extras e banco de horas diretamente à OS ativa, alimentando o custo real no módulo Financeiro.</p>
+                    </div>
+                </div>
+
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                    <div>
+                        <h4>Controle Digital de EPI &amp; Matriz</h4>
+                        <p>Gestão de CA, entregas assinadas e filtro rápido de soldadores, torneiros, caldeireiros e montadores habilitados.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna Direita: Painel HMI Interativo de RH -->
+            <div class="hmi-panel rh-hmi">
+                <div class="hmi-header">
+                    <div class="hmi-status">
+                        <span class="pulse-dot"></span>
+                        <span>RH // MOBILIZAÇÃO ATIVA</span>
+                    </div>
+                    <div class="hmi-controls rh-tabs">
+                        <button class="hmi-btn active" type="button" data-rh-tab="conformidade">
+                            <i class="fa-solid fa-shield-halved"></i> NRs &amp; ASO
+                        </button>
+                        <button class="hmi-btn" type="button" data-rh-tab="alocacao">
+                            <i class="fa-solid fa-diagram-project"></i> Horas / OS
+                        </button>
+                        <button class="hmi-btn" type="button" data-rh-tab="epi">
+                            <i class="fa-solid fa-hard-hat"></i> EPIs
+                        </button>
+                    </div>
+                </div>
+
+                <div class="rh-table-wrap">
+                    <!-- Aba 1: Conformidade -->
+                    <div class="vetec-tab-panel active" id="rh-panel-conformidade">
+                        <table class="vetec-table">
+                            <thead>
+                                <tr>
+                                    <th>Colaborador</th>
+                                    <th>Função</th>
+                                    <th>ASO / NRs</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Carlos Eduardo</strong></td>
+                                    <td>Soldador TIG/MIG</td>
+                                    <td>NR-12, NR-35 OK</td>
+                                    <td><span class="status-pill pill-ok">Liberado</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Marcos Vinícius</strong></td>
+                                    <td>Caldeireiro Ind.</td>
+                                    <td>NR-33 vence em 12d</td>
+                                    <td><span class="status-pill pill-warn">Renovar</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Rafael Oliveira</strong></td>
+                                    <td>Mec. Montador</td>
+                                    <td>ASO vencido</td>
+                                    <td><span class="status-pill pill-danger">Bloqueado</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lucas Ferreira</strong></td>
+                                    <td>Torneiro CNC</td>
+                                    <td>NR-10, NR-12 OK</td>
+                                    <td><span class="status-pill pill-ok">Liberado</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Aba 2: Alocação por OS -->
+                    <div class="vetec-tab-panel" id="rh-panel-alocacao">
+                        <table class="vetec-table">
+                            <thead>
+                                <tr>
+                                    <th>OS Ativa</th>
+                                    <th>Equipe</th>
+                                    <th>HH Apontado</th>
+                                    <th>Custo M.O.</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>OS-2026-041</strong> (Usinagem Eixo)</td>
+                                    <td>6 técnicos</td>
+                                    <td>312h / 340h</td>
+                                    <td class="mono-accent">R$ 26.520</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>OS-2026-044</strong> (Caldeiraria)</td>
+                                    <td>4 técnicos</td>
+                                    <td>188h / 200h</td>
+                                    <td class="mono-accent">R$ 15.040</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>OS-2026-049</strong> (Parada Ind.)</td>
+                                    <td>10 técnicos</td>
+                                    <td>410h / 500h</td>
+                                    <td class="mono-accent">R$ 36.900</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Aba 3: EPIs -->
+                    <div class="vetec-tab-panel" id="rh-panel-epi">
+                        <table class="vetec-table">
+                            <thead>
+                                <tr>
+                                    <th>Equipamento</th>
+                                    <th>Nº CA</th>
+                                    <th>Colaborador</th>
+                                    <th>Validade</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Cinto Paraquedista</strong></td>
+                                    <td class="mono-muted">CA 35.812</td>
+                                    <td>Carlos Eduardo</td>
+                                    <td><span class="status-pill pill-ok">Válido (8m)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Máscara Solda Auto.</strong></td>
+                                    <td class="mono-muted">CA 41.209</td>
+                                    <td>Marcos Vinícius</td>
+                                    <td><span class="status-pill pill-ok">Válido (11m)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Botina Biqueira Comp.</strong></td>
+                                    <td class="mono-muted">CA 29.440</td>
+                                    <td>Lucas Ferreira</td>
+                                    <td><span class="status-pill pill-warn">Trocar (20d)</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="hmi-footer" style="padding: 12px 20px;">
+                    <span class="tel-label"><i class="fa-solid fa-link" style="color: var(--accent-blue);"></i> INTEGRADO À PRODUÇÃO &amp; FINANCEIRO (CUSTO REAL POR OS)</span>
+                    <span class="tel-label" style="color: var(--success-green);">SYNC: TEMPO REAL</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

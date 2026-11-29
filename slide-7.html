@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROI | Aether</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <!-- CONTEÚDO DO SLIDE -->
+    <section class="container hidden">
+        
+        <div style="text-align: left; margin-bottom: 1.25rem; width: 100%; max-width: 1100px; margin: 0 auto 1.25rem auto;">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--success-green); letter-spacing: 2px;">// VALIDAÇÃO FINANCEIRA &amp; EVIDÊNCIAS ACADÊMICAS</span>
+            <h2 class="title-section" style="border: none; padding: 0; font-size: 2.25rem; margin-top: 0.35rem; margin-bottom: 0.25rem;">Impacto Operacional &amp; ROI (c/ Infraestrutura)</h2>
+            <p class="subtitle" style="padding: 0; margin-bottom: 0;">Projeção transparente considerando o software (R$ 60k) + custo real de infraestrutura no 1º ano.</p>
+        </div>
+
+        <div class="roi-dashboard">
+            
+            <!-- Coluna Esquerda: Evidências de Universidades -->
+            <div class="roi-benefits" style="padding: 1.7rem 1.9rem;">
+                <h3><i class="fa-solid fa-graduation-cap"></i> Evidências Científicas</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.15rem; font-size: 0.85rem;">Pesquisas universitárias longitudinais em manufatura comprovam 3 frentes de recuperação de capital:</p>
+                
+                <div class="benefit-item" style="margin-bottom: 1rem;">
+                    <div class="benefit-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                    <div>
+                        <h4>Redução do Custo Produtivo (CPV) e Retrabalho</h4>
+                        <p>Estudo empírico comprovou <strong>queda estatisticamente significativa do CPV/COGS</strong> sobre a receita e maior eficiência por colaborador ao eliminar planilhas paralelas.</p>
+                        <span class="roi-source-tag"><i class="fa-solid fa-building-columns"></i> Michigan State Univ. — Poston &amp; Grabski (2001) • FEA-USP — Souza &amp; Zwicker</span>
+                    </div>
+                </div>
+
+                <div class="benefit-item" style="margin-bottom: 1rem;">
+                    <div class="benefit-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                    <div>
+                        <h4>Maior Giro de Estoque &amp; Produtividade</h4>
+                        <p>Análise de mais de <strong>350 empresas</strong> demonstrou <strong>maior giro de estoque (inventory turnover)</strong>, maior receita por funcionário e margens operacionais superiores.</p>
+                        <span class="roi-source-tag"><i class="fa-solid fa-building-columns"></i> Wharton School (UPenn) — Hitt, Wu &amp; Zhou (2002), JMIS</span>
+                    </div>
+                </div>
+
+                <div class="benefit-item" style="margin-bottom: 0;">
+                    <div class="benefit-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                    <div>
+                        <h4>Pontualidade de Entregas &amp; Ciclo de Pedidos</h4>
+                        <p>Estudos em plantas industriais comprovaram <strong>ganho consistente em entregas no prazo</strong>, menor variabilidade de <em>lead time</em> e redução do ciclo pedido-faturamento.</p>
+                        <span class="roi-source-tag"><i class="fa-solid fa-building-columns"></i> Harvard Business School — McAfee (2002) • Indiana Univ. — Mabert et al. (2003)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna Direita: Projeção Financeira Vetec (Software + Infraestrutura) -->
+            <div class="roi-scoreboard" style="padding: 1.7rem 1.9rem;">
+                <div class="scoreboard-header" style="margin-bottom: 0.9rem;">
+                    <span>CENÁRIO-BASE (ANO 1)</span>
+                    <div class="hmi-controls" style="padding: 3px;" role="group" aria-label="Cenário de Infraestrutura no ROI">
+                        <button class="hmi-btn active" type="button" data-roi-infra="cloud" style="padding: 5px 10px; font-size: 0.72rem;">
+                            <i class="fa-solid fa-cloud"></i> c/ Cloud
+                        </button>
+                        <button class="hmi-btn" type="button" data-roi-infra="local" style="padding: 5px 10px; font-size: 0.72rem;">
+                            <i class="fa-solid fa-server"></i> c/ Local
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ganho Anual -->
+                <div class="metric-highlight" style="margin-bottom: 1.1rem; padding-bottom: 0.95rem;">
+                    <span class="metric-label">Economia Operacional Estimada*</span>
+                    <div class="metric-value" style="font-size: 3.1rem;">R$ 90.000</div>
+                    <span class="metric-sub">por ano (~R$ 7.500 / mês em ganhos operacionais)</span>
+                </div>
+
+                <!-- Composição Transparente do Investimento (Software + Infra) -->
+                <div class="roi-breakdown">
+                    <div class="roi-break-row">
+                        <span>Aether (7 módulos + Consultoria)</span>
+                        <strong>R$ 60.000</strong>
+                    </div>
+                    <div class="roi-break-row">
+                        <span id="roi-infra-label">Infraestrutura Cloud (12 meses • ~R$ 500/mês)</span>
+                        <strong id="roi-infra-val">+ R$ 6.000</strong>
+                    </div>
+                    <div class="roi-break-row roi-break-total">
+                        <span>Investimento Total (Ano 1)</span>
+                        <strong id="roi-total-val">R$ 66.000</strong>
+                    </div>
+                </div>
+
+                <!-- Gráfico de Barras CSS -->
+                <div class="roi-bars-container" style="margin-bottom: 1rem;">
+                    <div class="bar-group" style="margin-bottom: 0.7rem;">
+                        <span class="bar-label" id="roi-bar-inv-label">Investimento Total c/ Cloud (R$ 66k)</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-investment" id="roi-bar-inv" style="width: 66%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-group" style="margin-bottom: 0;">
+                        <span class="bar-label">Retorno Projetado no 1º Ano (R$ 90k)</span>
+                        <div class="bar-track">
+                            <div class="bar-fill bar-return" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payback & Saldo Líquido Ano 1 -->
+                <div class="payback-box" style="margin-bottom: 0.9rem; padding: 0.95rem 1.1rem;">
+                    <div>
+                        <span class="metric-label">Payback Estimado (c/ Infra)</span>
+                        <div class="payback-value" id="roi-payback" style="font-size: 1.75rem;">8,8 Meses</div>
+                    </div>
+                    <div style="text-align: right;">
+                        <span class="metric-label">Saldo Líquido Ano 1</span>
+                        <div class="payback-value" id="roi-net" style="font-size: 1.5rem; color: var(--success-green);">+ R$ 24.000</div>
+                    </div>
+                </div>
+                
+                <div class="efficiency-tag" style="padding: 0.65rem;">
+                    <i class="fa-solid fa-building-columns"></i> Retorno positivo em ROA/ROS comprovado (Georgia Tech — Hendricks et al., 2007)
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Rodapé com referências bibliográficas -->
+        <div class="roi-footnote">
+            <i class="fa-solid fa-book-bookmark"></i>
+            <span>
+                <strong>Referências acadêmicas:</strong>
+                Poston &amp; Grabski (2001), <em>Int. J. of Accounting Information Systems</em> (Michigan State Univ.);
+                Hitt, Wu &amp; Zhou (2002), <em>JMIS</em> (Wharton / UPenn);
+                McAfee (2002), <em>Management Science</em> (Harvard Business School);
+                Mabert et al. (2003), <em>EJOR</em> (Indiana Univ.);
+                Hendricks, Singhal &amp; Stratman (2007), <em>JOM</em> (Georgia Tech);
+                Souza &amp; Zwicker (2000), <em>Cad. Pesq. Adm.</em> (FEA-USP).
+                *Valores em R$ são projeções ilustrativas sobre o cenário médio de infra (Cloud R$ 6k/ano ou Local R$ 14,3k no Ano 1).
+            </span>
+        </div>
+    </section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+    <script>
+        (function() {
+            const scenarios = {
+                cloud: {
+                    infraLabel: 'Infraestrutura Cloud (12 meses • ~R$ 500/mês)',
+                    infraVal: '+ R$ 6.000',
+                    totalVal: 'R$ 66.000',
+                    barLabel: 'Investimento Total c/ Cloud (R$ 66k)',
+                    barWidth: '66%',
+                    payback: '8,8 Meses',
+                    net: '+ R$ 24.000'
+                },
+                local: {
+                    infraLabel: 'Servidor Local + UPS (~R$ 11k) + Manut./Ano (~R$ 3,3k)',
+                    infraVal: '+ R$ 14.300',
+                    totalVal: 'R$ 74.300',
+                    barLabel: 'Investimento Total c/ Servidor Local (R$ 74,3k)',
+                    barWidth: '74.3%',
+                    payback: '9,9 Meses',
+                    net: '+ R$ 15.700'
+                }
+            };
+
+            document.querySelectorAll('[data-roi-infra]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const key = btn.getAttribute('data-roi-infra');
+                    const data = scenarios[key];
+                    if (!data) return;
+
+                    document.querySelectorAll('[data-roi-infra]').forEach((b) => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    document.getElementById('roi-infra-label').textContent = data.infraLabel;
+                    document.getElementById('roi-infra-val').textContent = data.infraVal;
+                    document.getElementById('roi-total-val').textContent = data.totalVal;
+                    document.getElementById('roi-bar-inv-label').textContent = data.barLabel;
+                    document.getElementById('roi-bar-inv').style.width = data.barWidth;
+                    document.getElementById('roi-payback').textContent = data.payback;
+                    document.getElementById('roi-net').textContent = data.net;
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Dispositivos | Aether</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section id="dispositivos" class="container v72-dev-section">
+    <div class="vetec-slide-top v72-head">
+        <div>
+            <span class="mono-kicker"><i class="fa-solid fa-display"></i> EXPERIÊNCIA RESPONSIVA • AETHER EM TODAS AS TELAS</span>
+            <h2 class="title-section"><i class="fa-solid fa-laptop-code"></i> Escritório, Chão de Fábrica e Campo Conectados</h2>
+            <p class="subtitle">A mesma base de dados adaptada para cada rotina — zero instalação local e atualização instantânea.</p>
+        </div>
+        <div class="v72-sync-pill" id="v72-sync-pill">
+            <span class="v72-sync-dot"></span>
+            <span id="v72-sync-text">TESTE AO VIVO: CLIQUE NOS BOTÕES DO TABLET</span>
+        </div>
+    </div>
+
+    <!-- PALCO DOS 3 DISPOSITIVOS -->
+    <div class="v72-stage">
+        <!-- 1. PC / DESKTOP -->
+        <div class="v72-device v72-desktop" data-v72-device="desktop">
+            <div class="v72-desktop-bezel">
+                <div class="v72-topbar">
+                    <div class="win-dots"><i></i><i></i><i></i></div>
+                    <div class="v72-url"><i class="fa-solid fa-lock"></i> aether.vetec.ind.br/painel</div>
+                    <div class="v72-live-tag" id="v72-dt-sync"><span class="v72-mini-dot"></span> SYNC</div>
+                </div>
+
+                <div class="v72-dt-screen">
+                    <aside class="v72-dt-side">
+                        <div class="v72-dt-brand">AETHER</div>
+                        <div class="v72-dt-nav active"><i class="fa-solid fa-gauge-high"></i> Painel</div>
+                        <div class="v72-dt-nav"><i class="fa-solid fa-compass-drafting"></i> Engenharia</div>
+                        <div class="v72-dt-nav"><i class="fa-solid fa-gears"></i> OSs / PCP</div>
+                        <div class="v72-dt-nav"><i class="fa-solid fa-boxes-stacked"></i> Supply NF-e</div>
+                        <div class="v72-dt-nav"><i class="fa-solid fa-users"></i> RH & NRs</div>
+                        <div class="v72-dt-nav"><i class="fa-solid fa-wallet"></i> Financeiro</div>
+                    </aside>
+
+                    <div class="v72-dt-main">
+                        <div class="v72-dt-kpis">
+                            <div class="v72-kpi">
+                                <span>FATURAMENTO</span>
+                                <strong id="v72-dt-rev">R$ 342,8k</strong>
+                            </div>
+                            <div class="v72-kpi">
+                                <span>MARGEM MÉDIA</span>
+                                <strong class="c-green" id="v72-dt-margin">28,4%</strong>
+                            </div>
+                            <div class="v72-kpi">
+                                <span>OTIF PRAZO</span>
+                                <strong id="v72-dt-otif">94,2%</strong>
+                            </div>
+                        </div>
+
+                        <div class="v72-chart">
+                            <div class="v72-chart-head">
+                                <span>Produção & Margem por OS</span>
+                                <small>AO VIVO</small>
+                            </div>
+                            <div class="v72-bars">
+                                <div class="v72-bar-col">
+                                    <span class="v72-bar-val" id="v72-b1-val">85%</span>
+                                    <div class="v72-bar-track"><i id="v72-b1-fill" class="fill-blue" style="height:85%"></i></div>
+                                    <small>OS-41</small>
+                                </div>
+                                <div class="v72-bar-col">
+                                    <span class="v72-bar-val">68%</span>
+                                    <div class="v72-bar-track"><i class="fill-blue" style="height:68%"></i></div>
+                                    <small>OS-44</small>
+                                </div>
+                                <div class="v72-bar-col">
+                                    <span class="v72-bar-val">54%</span>
+                                    <div class="v72-bar-track"><i class="fill-amber" style="height:54%"></i></div>
+                                    <small>OS-49</small>
+                                </div>
+                                <div class="v72-bar-col">
+                                    <span class="v72-bar-val">96%</span>
+                                    <div class="v72-bar-track"><i class="fill-green" style="height:96%"></i></div>
+                                    <small>OS-52</small>
+                                </div>
+                                <div class="v72-bar-col">
+                                    <span class="v72-bar-val">78%</span>
+                                    <div class="v72-bar-track"><i class="fill-blue" style="height:78%"></i></div>
+                                    <small>OS-55</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="v72-rows">
+                            <div class="v72-row v72-row-live" id="v72-dt-os41">
+                                <span><strong>OS-041</strong> • Eixo Britador</span>
+                                <em class="v72-badge ok" id="v72-dt-badge">Tornearia 85%</em>
+                            </div>
+                            <div class="v72-row">
+                                <span><strong>OS-044</strong> • Caldeiraria</span>
+                                <em class="v72-badge ok">Solda 68%</em>
+                            </div>
+                            <div class="v72-row">
+                                <span><strong>OS-049</strong> • Parada Planta B</span>
+                                <em class="v72-badge warn">Alerta HH</em>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="v72-stand-neck"></div>
+            <div class="v72-stand-base"></div>
+        </div>
+
+        <!-- CONECTOR SYNC 1 -->
+        <div class="v72-sync-link" aria-hidden="true">
+            <span class="v72-link-line"></span>
+            <i class="fa-solid fa-arrows-rotate"></i>
+            <span class="v72-link-line"></span>
+        </div>
+
+        <!-- 2. TABLET NA FÁBRICA (INTERATIVO) -->
+        <div class="v72-device v72-tablet" data-v72-device="tablet">
+            <div class="v72-tb-cam"></div>
+            <div class="v72-tb-screen">
+                <div class="v72-tb-head">
+                    <span><i class="fa-solid fa-industry"></i> CHÃO DE FÁBRICA</span>
+                    <strong>OS-041</strong>
+                </div>
+
+                <div class="v72-tb-job">
+                    <strong>Eixo Britador — Tornearia CNC</strong>
+                    <span>Operador: Lucas Ferreira • Etapa 3/4</span>
+                </div>
+
+                <div class="v72-tb-timer" id="v72-timer">04:28:15</div>
+
+                <div class="v72-tb-actions">
+                    <button type="button" class="v72-tb-btn btn-run active" data-v72-action="run">
+                        <i class="fa-solid fa-play"></i> Em Curso
+                    </button>
+                    <button type="button" class="v72-tb-btn btn-pause" data-v72-action="pause">
+                        <i class="fa-solid fa-pause"></i> Pausa
+                    </button>
+                    <button type="button" class="v72-tb-btn btn-done" data-v72-action="done">
+                        <i class="fa-solid fa-check"></i> Concluir
+                    </button>
+                </div>
+
+                <div class="v72-tb-foot">
+                    <span><i class="fa-solid fa-file-pdf"></i> Desenho Rev.04</span>
+                    <span class="c-green" id="v72-tb-state">● Apontamento Online</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONECTOR SYNC 2 -->
+        <div class="v72-sync-link" aria-hidden="true">
+            <span class="v72-link-line"></span>
+            <i class="fa-solid fa-arrows-rotate"></i>
+            <span class="v72-link-line"></span>
+        </div>
+
+        <!-- 3. CELULAR EM CAMPO -->
+        <div class="v72-device v72-phone" data-v72-device="phone">
+            <div class="v72-ph-notch"></div>
+            <div class="v72-ph-screen">
+                <div class="v72-ph-head">
+                    <span>AETHER</span>
+                    <strong class="c-green">● LIVE</strong>
+                </div>
+
+                <div class="v72-ph-metric">
+                    <span>MARGEM OS</span>
+                    <strong id="v72-ph-margin">28,4%</strong>
+                </div>
+
+                <div class="v72-ph-metric">
+                    <span>RH / NRs ATIVAS</span>
+                    <strong class="c-green">98,4%</strong>
+                </div>
+
+                <div class="v72-ph-alert ok" id="v72-ph-alert">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span id="v72-ph-alert-txt">OS-041 ativa na Tornearia (85%)</span>
+                </div>
+
+                <div class="v72-ph-btn">
+                    <i class="fa-solid fa-bolt"></i> Painel Diretoria
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARDS INFERIORES CONECTADOS AOS DISPOSITIVOS -->
+    <div class="v72-roles">
+        <div class="v72-role-card" data-v72-role="desktop">
+            <div class="v72-role-ico"><i class="fa-solid fa-desktop"></i></div>
+            <div>
+                <div class="v72-role-top">
+                    <h4>PC / Desktop</h4>
+                    <span>ESCRITÓRIO</span>
+                </div>
+                <p>Engenharia (BOM/CAD), Compras com Supply NF-e, RH, Financeiro e gestão completa.</p>
+            </div>
+        </div>
+
+        <div class="v72-role-card" data-v72-role="tablet">
+            <div class="v72-role-ico"><i class="fa-solid fa-tablet-screen-button"></i></div>
+            <div>
+                <div class="v72-role-top">
+                    <h4>Tablet na Fábrica</h4>
+                    <span>PRODUÇÃO</span>
+                </div>
+                <p>Apontamento em 1 toque de usinagem/solda, leitura de desenhos e baixa de insumos.</p>
+            </div>
+        </div>
+
+        <div class="v72-role-card" data-v72-role="phone">
+            <div class="v72-role-ico"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <div>
+                <div class="v72-role-top">
+                    <h4>Celular em Campo</h4>
+                    <span>DIRETORIA</span>
+                </div>
+                <p>Indicadores em tempo real, alertas críticos, aprovações de compra e controle fora da sede.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

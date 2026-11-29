@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão no Escuro | Aether</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section id="dor-gestao" class="container v71-dor-section">
+    <div class="vetec-slide-top v71-head">
+        <div>
+            <span class="mono-kicker"><i class="fa-solid fa-eye-slash"></i> DIAGNÓSTICO EXECUTIVO • A DOR DA DIRETORIA</span>
+            <h2 class="title-section"><i class="fa-solid fa-triangle-exclamation"></i> O Peso de Gerir Sem Visão em Tempo Real</h2>
+            <p class="subtitle">Quando o dono precisa perguntar para 4 pessoas no WhatsApp para saber como a própria empresa está hoje.</p>
+        </div>
+        </div>
+
+    <div class="v71-grid">
+        <!-- COLUNA ESQUERDA: 4 PERGUNTAS INTERATIVAS -->
+        <div class="v71-cards-col" data-v71-dors>
+            <button type="button" class="v71-dor-card active" data-v71-idx="0">
+                <div class="v71-dor-ico"><i class="fa-solid fa-sack-xmark"></i></div>
+                <div class="v71-dor-body">
+                    <div class="v71-dor-top">
+                        <h4>"Essa obra deu lucro ou prejuízo?"</h4>
+                        <span class="v71-dor-tag">MARGEM CEGA</span>
+                    </div>
+                    <p>Sem apropriação em tempo real, o custo real de horas e materiais só aparece no fechamento do mês.</p>
+                </div>
+            </button>
+
+            <button type="button" class="v71-dor-card" data-v71-idx="1">
+                <div class="v71-dor-ico"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div class="v71-dor-body">
+                    <div class="v71-dor-top">
+                        <h4>"A entrega de sexta vai atrasar?"</h4>
+                        <span class="v71-dor-tag">PRAZO NO ESCURO</span>
+                    </div>
+                    <p>Para saber em qual máquina ou etapa a OS está parada, é preciso ligar ou ir pessoalmente ao galpão.</p>
+                </div>
+            </button>
+
+            <button type="button" class="v71-dor-card" data-v71-idx="2">
+                <div class="v71-dor-ico"><i class="fa-solid fa-boxes-packing"></i></div>
+                <div class="v71-dor-body">
+                    <div class="v71-dor-top">
+                        <h4>"Temos material ou vamos parar?"</h4>
+                        <span class="v71-dor-tag">COMPRA REATIVA</span>
+                    </div>
+                    <p>Decisões no "achismo" geram compras emergenciais mais caras, material duplicado e equipe ociosa.</p>
+                </div>
+            </button>
+
+            <button type="button" class="v71-dor-card" data-v71-idx="3">
+                <div class="v71-dor-ico"><i class="fa-solid fa-person-running"></i></div>
+                <div class="v71-dor-body">
+                    <div class="v71-dor-top">
+                        <h4>"Se eu sair hoje, a empresa anda?"</h4>
+                        <span class="v71-dor-tag">DONO REFÉM</span>
+                    </div>
+                    <p>A operação depende da presença física da diretoria para cobrar prazos, aprovar cotações e apagar incêndios.</p>
+                </div>
+            </button>
+        </div>
+
+        <!-- COLUNA DIREITA: PAINEL COMPARATIVO DINÂMICO -->
+        <div class="v71-panel">
+            <div class="v71-panel-bar">
+                <div class="v71-panel-status">
+                    <span class="pulse-dot"></span>
+                    <span id="v71-kicker">DIAGNÓSTICO 01/04 • MARGEM POR OBRA</span>
+                </div>
+                <span class="v71-panel-impact" id="v71-impact">IMPACTO DIRETO NO LUCRO</span>
+            </div>
+
+            <!-- FAIXA DE LATÊNCIA (DESTAQUE VISUAL) -->
+            <div class="v71-latency-strip">
+                <div class="v71-lat-box lat-bad">
+                    <span>RESPOSTA HOJE</span>
+                    <strong id="v71-lat-bad">15 a 30 dias</strong>
+                </div>
+                <div class="v71-lat-arrow"><i class="fa-solid fa-angles-right"></i></div>
+                <div class="v71-lat-box lat-good">
+                    <span>COM O AETHER</span>
+                    <strong id="v71-lat-good">Tempo real</strong>
+                </div>
+            </div>
+
+            <!-- BLOCOS SIMÉTRICOS: HOJE vs AETHER -->
+            <div class="v71-compare-stack">
+                <div class="v71-box v71-box-bad">
+                    <div class="v71-box-head">
+                        <span class="status-pill pill-danger"><i class="fa-solid fa-xmark"></i> HOJE (NO ESCURO)</span>
+                        <span class="v71-box-sub sub-bad" id="v71-bad-tag">Visão retroativa</span>
+                    </div>
+                    <ul class="v71-list" id="v71-bad-list">
+                        <li><i class="fa-solid fa-circle-xmark"></i> <span><strong>Fonte:</strong> planilhas soltas, papel e memória de equipe.</span></li>
+                        <li><i class="fa-solid fa-circle-xmark"></i> <span><strong>Descoberta:</strong> só vê o prejuízo depois da obra entregue.</span></li>
+                        <li><i class="fa-solid fa-circle-xmark"></i> <span><strong>Postura:</strong> reativa — sem tempo hábil para corrigir rota.</span></li>
+                    </ul>
+                </div>
+
+                <div class="v71-bridge">
+                    <span><i class="fa-solid fa-arrow-down"></i> COM O AETHER EM TEMPO REAL</span>
+                </div>
+
+                <div class="v71-box v71-box-good">
+                    <div class="v71-box-head">
+                        <span class="status-pill pill-ok"><i class="fa-solid fa-check"></i> VISIBILIDADE TOTAL</span>
+                        <span class="v71-box-sub sub-good" id="v71-good-tag">Decisão imediata</span>
+                    </div>
+                    <ul class="v71-list" id="v71-good-list">
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Fonte:</strong> base única alimentada por OS, NF-e e fábrica.</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Controle:</strong> orçado vs. realizado atualizado a cada apontamento.</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span><strong>Postura:</strong> estratégica — corrige desvios com a OS ainda aberta.</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="v71-quote">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>Quem não vê a operação em tempo real não gerencia — <strong>apaga incêndios</strong>.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecossistema Aether | Vetec</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section id="ecossistema-aether" class="container v74-eco-section">
+    <div class="vetec-slide-top v74-head">
+        <div>
+            <span class="mono-kicker"><i class="fa-solid fa-diagram-project"></i> ARQUITETURA INTEGRADA • ECOSSISTEMA AETHER</span>
+            <h2 class="title-section"><i class="fa-solid fa-microchip"></i> O Ecossistema Aether na VETEC</h2>
+            <p class="subtitle">Todos os setores conectados em tempo real ao redor de uma única fonte confiável de dados.</p>
+        </div>
+        </div>
+
+    <div class="v74-hmi">
+        <!-- TOPO DO PAINEL HMI -->
+        <div class="hmi-header v74-hmi-top">
+            <div class="hmi-status">
+                <span class="pulse-dot"></span>
+                <span>SISTEMA OPERACIONAL • SINCRONIA ATIVA</span>
+            </div>
+            <div class="hmi-title">AETHER // TOPOLOGIA INTEGRADA</div>
+            <div class="v74-ver">DOT • v2.0</div>
+        </div>
+
+        <!-- PALCO DA TOPOLOGIA (PANORÂMICO, ZERO SOBREPOSIÇÃO) -->
+        <div class="v74-stage" data-v74-stage>
+            <div class="corner corner-tl"></div>
+            <div class="corner corner-tr"></div>
+            <div class="corner corner-bl"></div>
+            <div class="corner corner-br"></div>
+
+            <!-- LINHAS VETORIAIS & PULSOS DE DADOS (COORDENADAS EM % EXATAS) -->
+            <svg class="v74-svg" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
+                <!-- Malha sutil de fundo conectando os setores -->
+                <polygon class="v74-mesh" points="500,54 830,86 860,198 830,306 170,306 140,198 170,86" />
+
+                <!-- Conexões base: cada nó -> Núcleo (500, 198) -->
+                <g class="v74-lines-base">
+                    <line data-v74-line="0" x1="170" y1="86"  x2="500" y2="198" />
+                    <line data-v74-line="1" x1="140" y1="198" x2="500" y2="198" />
+                    <line data-v74-line="2" x1="170" y1="306" x2="500" y2="198" />
+                    <line data-v74-line="3" x1="830" y1="86"  x2="500" y2="198" />
+                    <line data-v74-line="4" x1="860" y1="198" x2="500" y2="198" />
+                    <line data-v74-line="5" x1="830" y1="306" x2="500" y2="198" />
+                    <line data-v74-line="6" x1="500" y1="54"  x2="500" y2="198" />
+                </g>
+
+                <!-- Fluxo luminoso animado sobre as conexões -->
+                <g class="v74-lines-flow">
+                    <line data-v74-flow="0" x1="170" y1="86"  x2="500" y2="198" />
+                    <line data-v74-flow="1" x1="140" y1="198" x2="500" y2="198" />
+                    <line data-v74-flow="2" x1="170" y1="306" x2="500" y2="198" />
+                    <line data-v74-flow="3" x1="830" y1="86"  x2="500" y2="198" />
+                    <line data-v74-flow="4" x1="860" y1="198" x2="500" y2="198" />
+                    <line data-v74-flow="5" x1="830" y1="306" x2="500" y2="198" />
+                    <line data-v74-flow="6" x1="500" y1="54"  x2="500" y2="198" />
+                </g>
+            </svg>
+
+            <!-- NÚCLEO CENTRAL -->
+            <div class="v74-core" id="v74-core">
+                <div class="v74-core-ring"></div>
+                <i class="fa-solid fa-microchip"></i>
+                <strong>AETHER</strong>
+                <span>NÚCLEO VETEC</span>
+            </div>
+
+            <!-- 7 NÓS DISTRIBUÍDOS SEM COLISÃO -->
+            <button type="button" class="v74-node active" data-v74-node="0" style="left: 17%; top: 24%;">
+                <div class="v74-node-ico"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                <div class="v74-node-txt">
+                    <strong>Comercial</strong>
+                    <span>Orçamentos & BDI</span>
+                </div>
+            </button>
+
+            <button type="button" class="v74-node" data-v74-node="1" style="left: 14%; top: 55%;">
+                <div class="v74-node-ico"><i class="fa-solid fa-compass-drafting"></i></div>
+                <div class="v74-node-txt">
+                    <strong>Engenharia & PCP</strong>
+                    <span>OS, BOM & Prazos</span>
+                </div>
+            </button>
+
+            <button type="button" class="v74-node" data-v74-node="2" style="left: 17%; top: 85%;">
+                <div class="v74-node-ico"><i class="fa-solid fa-industry"></i></div>
+                <div class="v74-node-txt">
+                    <strong>Chão de Fábrica</strong>
+                    <span>Apontamento Tablet</span>
+                </div>
+            </button>
+
+            <button type="button" class="v74-node v74-node-supply" data-v74-node="3" style="left: 83%; top: 24%;">
+                <div class="v74-node-ico ico-green"><i class="fa-solid fa-boxes-stacked"></i></div>
+                <div class="v74-node-txt">
+                    <strong>Supply & Estoque</strong>
+                    <span>XML NF-e & Curva ABC</span>
+                </div>
+            </button>
+
+            <button type="button" class="v74-node" data-v74-node="4" style="left: 86%; top: 55%;">
+                <div class="v74-node-ico"><i class="fa-solid fa-users-gear"></i></div>
+                <div class="v74-node-txt">
+                    <strong>RH & SST</strong>
+                    <span>NRs, ASO & Equipe</span>
+                </div>
+            </button>
+
+            <button type="button" class="v74-node" data-v74-node="5" style="left: 83%; top: 85%;">
+                <div class="v74-node-ico"><i class="fa-solid fa-sack-dollar"></i></div>
+                <div class="v74-node-txt">
+                    <strong>Financeiro</strong>
+                    <span>Custos Reais & DRE</span>
+                </div>
+            </button>
+
+            <button type="button" class="v74-node v74-node-top" data-v74-node="6" style="left: 50%; top: 15%;">
+                <div class="v74-node-ico"><i class="fa-solid fa-gauge-high"></i></div>
+                <div class="v74-node-txt">
+                    <strong>Diretoria Mobile</strong>
+                    <span>BI & Aprovações 24/7</span>
+                </div>
+            </button>
+        </div>
+
+        <!-- FAIXA DEDICADA DE DETALHE DO FLUXO (NUNCA TAPA NENHUM NÓ) -->
+        <div class="v74-inspector">
+            <span class="status-pill pill-info" id="v74-ins-badge">01 • COMERCIAL</span>
+            <p id="v74-ins-text">
+                <strong>Orçamento aprovado vira OS em 1 clique:</strong> envia lista de materiais para Supply, metas de horas para o PCP e margem prevista para o Financeiro.
+            </p>
+        </div>
+
+        <!-- RODAPÉ HMI -->
+        <div class="hmi-footer v74-hmi-foot">
+            <div class="hmi-telemetry">
+                <div class="telemetry-item">
+                    <span class="tel-label">LATÊNCIA</span>
+                    <span class="tel-value success" id="v74-tel-lat">0.2s</span>
+                </div>
+                <div class="telemetry-item">
+                    <span class="tel-label">MÓDULOS CONECTADOS</span>
+                    <span class="tel-value success">7 / 7</span>
+                </div>
+                <div class="telemetry-item">
+                    <span class="tel-label">INTEGRIDADE DE DADOS</span>
+                    <span class="tel-value success">100%</span>
+                </div>
+            </div>
+
+            <div class="v74-actions">
+                <button type="button" class="v74-sim-btn" id="v74-sim-btn">
+                    <i class="fa-solid fa-play"></i> <span>Simular Fluxo de OS</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

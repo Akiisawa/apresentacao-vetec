@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Mobile | Aether</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section class="container hidden">
+        
+        <div class="vetec-slide-top" style="margin-bottom: 1.4rem;">
+            <div>
+                <span class="mono-kicker">// MOBILIDADE EXECUTIVA // USO FORA DA EMPRESA</span>
+                <h2 class="title-section" style="border: none; padding: 0; font-size: 2.25rem; margin-top: 0.35rem; margin-bottom: 0.25rem;">
+                    <i class="fa-solid fa-mobile-screen-button"></i> A Vetec na Palma da Mão
+                </h2>
+                <p class="subtitle" style="padding: 0; margin-bottom: 0;">Acompanhe a fábrica, aprove compras e consulte margens de qualquer lugar — em visitas a clientes, obras ou viagens.</p>
+            </div>
+            <span class="status-pill pill-ok"><i class="fa-solid fa-wifi"></i> ACESSO REMOTO SEGURO (HTTPS)</span>
+        </div>
+
+        <div class="mobile-showcase-grid">
+            
+            <!-- Coluna Esquerda: Mockup Interativo de Smartphone -->
+            <div class="phone-stage">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-statusbar">
+                        <span>09:42</span>
+                        <span class="phone-status-icons">
+                            <i class="fa-solid fa-signal"></i>
+                            <i class="fa-solid fa-wifi"></i>
+                            <i class="fa-solid fa-battery-three-quarters"></i>
+                        </span>
+                    </div>
+
+                    <div class="phone-app-header">
+                        <div>
+                            <small>VETEC Aether // MOBILE</small>
+                            <strong>Olá, Diretoria</strong>
+                        </div>
+                        <span class="phone-live-badge">● LIVE</span>
+                    </div>
+
+                    <!-- Abas interativas dentro do celular -->
+                    <div class="phone-tabs">
+                        <button class="phone-tab active" type="button" data-phone-tab="resumo">Resumo</button>
+                        <button class="phone-tab" type="button" data-phone-tab="aprovacoes">Aprovar <span class="phone-dot-count" id="phone-badge-count">2</span></button>
+                        <button class="phone-tab" type="button" data-phone-tab="alertas">Alertas</button>
+                    </div>
+
+                    <div class="phone-screen-body">
+                        <!-- Aba 1: Resumo -->
+                        <div class="phone-panel active" id="phone-panel-resumo">
+                            <div class="phone-kpi-pair">
+                                <div class="phone-kpi">
+                                    <span>FATURAMENTO MÊS</span>
+                                    <strong>R$ 342k</strong>
+                                    <small class="trend-ok">104% meta</small>
+                                </div>
+                                <div class="phone-kpi">
+                                    <span>MARGEM REAL</span>
+                                    <strong>28,4%</strong>
+                                    <small class="trend-ok">+2,4 p.p.</small>
+                                </div>
+                            </div>
+
+                            <div class="phone-card">
+                                <div class="phone-card-row">
+                                    <span><i class="fa-solid fa-gears"></i> OSs em Produção</span>
+                                    <strong>17 ativas</strong>
+                                </div>
+                                <div class="bar-track" style="height: 6px; margin-top: 6px;">
+                                    <div class="bar-fill bar-return" style="width: 82%;"></div>
+                                </div>
+                                <small class="mono-muted" style="font-size: 0.65rem;">16 no prazo • 1 em atenção (OS-049)</small>
+                            </div>
+
+                            <div class="phone-card">
+                                <div class="phone-card-row">
+                                    <span><i class="fa-solid fa-users-gear"></i> Equipe Campo (RH)</span>
+                                    <strong style="color: #34D399;">42 / 44 OK</strong>
+                                </div>
+                                <small class="mono-muted" style="font-size: 0.65rem;">Dossiês de NR &amp; ASO prontos p/ portaria</small>
+                            </div>
+                        </div>
+
+                        <!-- Aba 2: Aprovações rápidas (clicáveis!) -->
+                        <div class="phone-panel" id="phone-panel-aprovacoes">
+                            <div class="phone-approve-card" id="approve-card-1">
+                                <div class="phone-card-row">
+                                    <strong>Compra #412 • Aço 4140</strong>
+                                    <span class="mono-accent" style="font-size: 0.72rem;">R$ 4.280</span>
+                                </div>
+                                <small class="mono-muted" style="font-size: 0.65rem;">Vinculada à OS-041 • 3 cotações</small>
+                                <button class="phone-approve-btn" type="button" data-approve="approve-card-1">
+                                    <i class="fa-solid fa-check"></i> Aprovar Compra
+                                </button>
+                            </div>
+
+                            <div class="phone-approve-card" id="approve-card-2">
+                                <div class="phone-card-row">
+                                    <strong>Proposta #109 • Usinagem</strong>
+                                    <span class="mono-accent" style="font-size: 0.72rem;">R$ 28.500</span>
+                                </div>
+                                <small class="mono-muted" style="font-size: 0.65rem;">Margem est.: 31% • Prazo: 15 dias</small>
+                                <button class="phone-approve-btn" type="button" data-approve="approve-card-2">
+                                    <i class="fa-solid fa-check"></i> Liberar Proposta
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Aba 3: Alertas -->
+                        <div class="phone-panel" id="phone-panel-alertas">
+                            <div class="phone-alert-item alert-warn">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <div>
+                                    <strong>OS-049 atingiu 100% do HH</strong>
+                                    <span>Parada Planta B • Revisar horas extras</span>
+                                </div>
+                            </div>
+                            <div class="phone-alert-item alert-danger">
+                                <i class="fa-solid fa-id-card"></i>
+                                <div>
+                                    <strong>ASO vencido — Rafael O.</strong>
+                                    <span>Bloqueado automaticamente p/ mobilização</span>
+                                </div>
+                            </div>
+                            <div class="phone-alert-item alert-info">
+                                <i class="fa-solid fa-box-open"></i>
+                                <div>
+                                    <strong>Estoque mínimo atingido</strong>
+                                    <span>Eletrodo E7018 • Requisição gerada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phone-home-bar"></div>
+                </div>
+                <span class="phone-caption"><i class="fa-solid fa-hand-pointer"></i> Interativo: clique nas abas e aprove itens no celular</span>
+            </div>
+
+            <!-- Coluna Direita: Benefícios do Uso Fora da Empresa -->
+            <div class="mobile-benefits-col">
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-check-double"></i></div>
+                    <div>
+                        <h4>Aprovações Sem Travar a Fábrica</h4>
+                        <p>Compras, cotações e liberações de orçamento aprovadas em segundos pelo celular — a produção não espera o diretor voltar ao escritório.</p>
+                    </div>
+                </div>
+
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <div>
+                        <h4>Decisão em Visitas Comerciais e Obras</h4>
+                        <p>Antes de entrar em uma reunião no cliente, consulte histórico de pedidos, prazo real da fábrica e margem disponível direto na tela.</p>
+                    </div>
+                </div>
+
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-bell"></i></div>
+                    <div>
+                        <h4>Alertas Proativos de Desvio</h4>
+                        <p>Notificação imediata se uma OS estourar as horas previstas, se um insumo atingir estoque mínimo ou se um documento de SST vencer.</p>
+                    </div>
+                </div>
+
+                <div class="rh-pillar-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h4>Acesso Web Responsivo &amp; Seguro</h4>
+                        <p>Funciona em qualquer Android ou iPhone sem depender de instalação complexa, com login individual, trilha de auditoria e controle de permissões.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+    <script>
+        (function() {
+            // Abas internas do celular
+            document.querySelectorAll('[data-phone-tab]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const target = btn.getAttribute('data-phone-tab');
+                    document.querySelectorAll('[data-phone-tab]').forEach((b) => b.classList.remove('active'));
+                    document.querySelectorAll('.phone-panel').forEach((p) => p.classList.remove('active'));
+                    btn.classList.add('active');
+                    document.getElementById('phone-panel-' + target)?.classList.add('active');
+                });
+            });
+
+            // Aprovação interativa no mockup mobile
+            let pending = 2;
+            document.querySelectorAll('[data-approve]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    if (btn.classList.contains('approved')) return;
+                    btn.classList.add('approved');
+                    btn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Aprovado com Sucesso';
+                    pending = Math.max(0, pending - 1);
+                    const badge = document.getElementById('phone-badge-count');
+                    if (badge) {
+                        badge.textContent = String(pending);
+                        if (pending === 0) badge.style.background = 'var(--success-green)';
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

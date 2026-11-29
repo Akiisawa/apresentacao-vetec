@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxo Fragmentado | Aether</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section class="container hidden">
+        
+        <div style="text-align: center; margin-bottom: 1.8rem;">
+            <h2 class="title-section" style="border: none; padding: 0; font-size: 2.2rem; margin-top: 0.5rem;">O Fluxo Fragmentado Hoje</h2>
+            <p class="subtitle" style="padding: 0; margin-bottom: 0;">Setores operando como ilhas isoladas, com dados espalhados em planilhas, papéis e mensagens.</p>
+        </div>
+
+        <!-- PAINEL DE CONTROLE INDUSTRIAL (HMI) — MODO FRAGMENTADO -->
+        <div class="hmi-panel" style="border-color: rgba(239, 68, 68, 0.35);">
+            
+            <!-- Cabeçalho do Painel -->
+            <div class="hmi-header">
+                <div class="hmi-status danger">
+                    <span class="pulse-dot" id="hmi-live-dot"></span>
+                    <span id="hmi-live-text">ALERTA: FRAGMENTAÇÃO</span>
+                </div>
+                <div class="hmi-title" style="color: #fca5a5;">VETEC // TOPOLOGIA ATUAL</div>
+                <div class="hmi-version">STATUS: DESCONECTADO</div>
+            </div>
+
+            <!-- Área do Canvas (Travado no modo chaos) -->
+            <div class="hmi-canvas-container" style="cursor: default;">
+                <canvas id="ecosystemCanvas" data-mode="chaos"></canvas>
+                
+                <!-- Efeitos de moldura -->
+                <div class="corner corner-tl" style="border-color: var(--danger-red);"></div>
+                <div class="corner corner-tr" style="border-color: var(--danger-red);"></div>
+                <div class="corner corner-bl" style="border-color: var(--danger-red);"></div>
+                <div class="corner corner-br" style="border-color: var(--danger-red);"></div>
+                
+                <div class="hmi-overlay-instruction">
+                    <i class="fa-solid fa-link-slash" style="color: var(--danger-red);"></i> Sem núcleo central: informações se perdem entre setores
+                </div>
+            </div>
+
+            <!-- Rodapé do Painel (Telemetria e Status) -->
+            <div class="hmi-footer">
+                
+                <div class="hmi-telemetry">
+                    <div class="telemetry-item">
+                        <span class="tel-label">LATÊNCIA</span>
+                        <span class="tel-value danger" id="tel-latency">2.8s</span>
+                    </div>
+                    <div class="telemetry-item">
+                        <span class="tel-label">NÓS CONECTADOS</span>
+                        <span class="tel-value danger" id="tel-nodes">0 / 7</span>
+                    </div>
+                    <div class="telemetry-item">
+                        <span class="tel-label">INTEGRIDADE DE DADOS</span>
+                        <span class="tel-value danger" id="tel-data">41%</span>
+                    </div>
+                </div>
+
+                <div class="hmi-controls" style="border-color: rgba(239, 68, 68, 0.35);">
+                    <span class="hmi-btn danger active" style="cursor: default;">
+                        <i class="fa-solid fa-triangle-exclamation"></i> Fluxo Fragmentado
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether by DOT — Infraestrutura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="side-nav"></nav>
+
+    <section id="infraestrutura" class="container">
+    <div class="vetec-slide-top">
+        <div>
+            <span class="mono-kicker"><i class="fa-solid fa-server"></i> ARQUITETURA & ESTIMATIVAS DE CUSTO (MERCADO BR 2026)</span>
+            <h2 class="title-section"><i class="fa-solid fa-cloud"></i> Infraestrutura: Nuvem vs. Servidor Local</h2>
+            <p class="subtitle">Transparência total sobre investimento inicial e custo recorrente de hospedagem para rodar o Aether.</p>
+        </div>
+        <div class="hmi-controls" data-v6-tabs="infra">
+            <button type="button" class="hmi-btn active" data-v6-target="infra-compare"><i class="fa-solid fa-scale-balanced"></i> Comparativo</button>
+            <button type="button" class="hmi-btn" data-v6-target="infra-cloud"><i class="fa-solid fa-cloud"></i> Detalhe Cloud</button>
+            <button type="button" class="hmi-btn" data-v6-target="infra-local"><i class="fa-solid fa-hard-drive"></i> Detalhe Local</button>
+        </div>
+    </div>
+
+    <!-- VISÃO 1: COMPARATIVO -->
+    <div class="v6-tab-view active" data-v6-panel="infra" data-v6-id="infra-compare">
+        <div class="infra-cards-grid">
+            <div class="infra-card infra-card-highlight">
+                <div class="infra-card-top">
+                    <h3><i class="fa-solid fa-cloud"></i> Opção 1: Cloud / VPS no Brasil</h3>
+                    <span class="status-pill pill-ok">RECOMENDADA</span>
+                </div>
+                <p class="infra-desc">Servidor dedicado virtualizado em Datacenter Tier III no Brasil (São Paulo), com acesso seguro via HTTPS de qualquer lugar.</p>
+
+                <div class="infra-price-strip">
+                    <div class="infra-price-item">
+                        <span>INVESTIMENTO INICIAL (HARDWARE)</span>
+                        <strong class="price-ok">R$ 0</strong>
+                    </div>
+                    <div class="infra-price-item">
+                        <span>CUSTO MENSAL ESTIMADO</span>
+                        <strong>R$ 230 a R$ 500/mês</strong>
+                    </div>
+                </div>
+
+                <ul class="infra-list">
+                    <li><strong>VPS Linux Produção (4 vCPU • 8 GB RAM • SSD NVMe):</strong> R$ 130 a R$ 280/mês.</li>
+                    <li><strong>Banco de Dados + Backup Diário Off-site (100 GB):</strong> R$ 80 a R$ 180/mês.</li>
+                    <li><strong>Domínio, SSL e E-mail Transacional:</strong> R$ 20 a R$ 40/mês.</li>
+                    <li><strong>Benefício:</strong> acesso imediato no celular/fora da empresa, zero manutenção física e escala em minutos.</li>
+                </ul>
+            </div>
+
+            <div class="infra-card">
+                <div class="infra-card-top">
+                    <h3><i class="fa-solid fa-server"></i> Opção 2: Servidor Local (On-Premise)</h3>
+                    <span class="status-pill pill-warn">ALTO CAPEX</span>
+                </div>
+                <p class="infra-desc">Máquina física dedicada instalada dentro da sede da VETEC, operando em rede interna com backup externo complementar.</p>
+
+                <div class="infra-price-strip">
+                    <div class="infra-price-item">
+                        <span>INVESTIMENTO INICIAL (CAPEX)</span>
+                        <strong class="price-warn">R$ 10.300 a R$ 18.800</strong>
+                    </div>
+                    <div class="infra-price-item">
+                        <span>RECORRENTE (ENERGIA/LINK/BACKUP)</span>
+                        <strong>R$ 180 a R$ 320/mês</strong>
+                    </div>
+                </div>
+
+                <ul class="infra-list">
+                    <li><strong>Servidor Torre (Dell PowerEdge T150 Xeon • 16 GB • RAID):</strong> R$ 8.500 a R$ 15.600.</li>
+                    <li><strong>Nobreak Senoidal + Rack/Proteção + Backup Externo:</strong> R$ 1.800 a R$ 3.200.</li>
+                    <li><strong>Custos Ocultos:</strong> depreciação de peças, troca de discos/baterias e dependência da energia/internet local.</li>
+                    <li><strong>Acesso Externo:</strong> exige VPN ou túnel seguro para a diretoria acessar fora da empresa.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="roi-footnote">
+            <i class="fa-solid fa-circle-info"></i>
+            <div>
+                <strong>Recomendação Técnica DOT:</strong> Iniciar em <strong>Cloud no Brasil (R$ 230 a R$ 500/mês)</strong> libera capital de giro (economia imediata de +R$ 10 mil em hardware) e garante acesso mobile nativo para a diretoria. A contratação pode ficar diretamente no CNPJ da VETEC para máxima transparência.
+            </div>
+        </div>
+    </div>
+
+    <!-- VISÃO 2: DETALHE CLOUD -->
+    <div class="v6-tab-view" data-v6-panel="infra" data-v6-id="infra-cloud">
+        <div class="infra-card infra-card-highlight">
+            <div class="infra-detail-head">
+                <div>
+                    <span class="mono-accent">DETALHAMENTO DE PROVEDORES (DATACENTER EM SÃO PAULO)</span>
+                    <h3 style="color:#fff; margin-top:4px;"><i class="fa-solid fa-cloud-arrow-up" style="color:var(--accent-blue); margin-right:8px;"></i> Composição Estimada do Ambiente em Nuvem</h3>
+                </div>
+                <div class="infra-badge-price">
+                    <span>FAIXA TOTAL ESTIMADA</span>
+                    <strong>R$ 230 a R$ 500/mês</strong>
+                </div>
+            </div>
+
+            <table class="vetec-table" style="margin-top:0.8rem;">
+                <thead>
+                    <tr>
+                        <th>Componente</th>
+                        <th>Especificação Recomendada</th>
+                        <th>Referência de Mercado (BR)</th>
+                        <th>Estimativa Mensal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Servidor de Aplicação (VPS)</strong></td>
+                        <td>Linux, 2 a 4 vCPUs dedicadas, 8 GB RAM, 150–200 GB NVMe</td>
+                        <td class="mono-muted">Locaweb / Audaks / Hostinger / Task</td>
+                        <td class="mono-accent">R$ 130 – R$ 280</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Banco de Dados & Backups</strong></td>
+                        <td>Snapshots diários automatizados + cópia externa criptografada</td>
+                        <td class="mono-muted">Object Storage / Managed DB</td>
+                        <td class="mono-accent">R$ 80 – R$ 180</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Domínio, SSL & Alertas</strong></td>
+                        <td>Certificado HTTPS, domínio .com.br e disparo de notificações</td>
+                        <td class="mono-muted">Registro.br + SMTP Transacional</td>
+                        <td class="mono-accent">R$ 20 – R$ 40</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- VISÃO 3: DETALHE LOCAL -->
+    <div class="v6-tab-view" data-v6-panel="infra" data-v6-id="infra-local">
+        <div class="infra-card">
+            <div class="infra-detail-head">
+                <div>
+                    <span class="mono-accent">DETALHAMENTO DE HARDWARE ON-PREMISE</span>
+                    <h3 style="color:#fff; margin-top:4px;"><i class="fa-solid fa-microchip" style="color:var(--accent-blue); margin-right:8px;"></i> Composição Estimada do Servidor Local</h3>
+                </div>
+                <div class="infra-badge-price">
+                    <span>INVESTIMENTO INICIAL</span>
+                    <strong>R$ 10.300 – R$ 18.800</strong>
+                </div>
+            </div>
+
+            <table class="vetec-table" style="margin-top:0.8rem;">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Especificação Mínima Segura</th>
+                        <th>Tipo de Custo</th>
+                        <th>Estimativa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Servidor Corporativo Torre</strong></td>
+                        <td>Intel Xeon, 16 GB RAM ECC, 2× SSD em RAID 1 (espelhamento)</td>
+                        <td><span class="status-pill pill-warn">ÚNICO (CAPEX)</span></td>
+                        <td class="mono-accent">R$ 8.500 – R$ 15.600</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Nobreak Senoidal + Proteção</strong></td>
+                        <td>1500VA+ com autonomia para desligamento seguro + mini rack</td>
+                        <td><span class="status-pill pill-warn">ÚNICO (CAPEX)</span></td>
+                        <td class="mono-accent">R$ 1.800 – R$ 3.200</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Operação Mensal Local</strong></td>
+                        <td>Energia 24/7 + Backup externo em nuvem + IP Fixo/Túnel seguro</td>
+                        <td><span class="status-pill pill-info">MENSAL (OPEX)</span></td>
+                        <td class="mono-accent">R$ 180 – R$ 320/mês</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+
+    <script src="slides-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

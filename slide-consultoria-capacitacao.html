@@ -2,103 +2,50 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aether by DOT — Consultoria & Capacitação</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Parceria com André | DOT para VETEC</title>
+    <link rel="stylesheet" href="apresentacao.css">
+    <script defer src="slides-config.js"></script>
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="side-nav"></nav>
+<body class="vetec-deck">
+    <div class="deck-frame">
+        <header class="deck-header">
+            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
+                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
+            </a>
+            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
+            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+        </header>
 
-    <section id="consultoria-capacitacao" class="container">
-    <div class="vetec-slide-top">
-        <div>
-            <span class="mono-kicker"><i class="fa-solid fa-award"></i> VALOR AGREGADO INCLUSO NO INVESTIMENTO DE R$ 60.000</span>
-            <h2 class="title-section"><i class="fa-solid fa-people-arrows"></i> Consultoria & Capacitação do Time</h2>
-            <p class="subtitle">Não entregamos apenas um sistema: estruturamos processos, calibramos o Supply e treinamos cada pessoa da operação.</p>
-        </div>
-        <div class="vetec-kpi-strip">
-            <div class="vetec-kpi-box">
-                <span class="tel-label">CUSTO ADICIONAL</span>
-                <span class="tel-value success">R$ 0 (INCLUSO)</span>
-            </div>
-        </div>
+        <main id="conteudo" class="deck-content">
+            <p class="deck-kicker">Como trabalharemos juntos</p>
+            <h1>O processo é definido com a VETEC</h1>
+            <p class="deck-intro">André e os responsáveis de cada área conduzem as decisões. A DOT facilita as oficinas, registra as regras e transforma o fluxo validado em um protótipo para a equipe testar.</p>
+
+            <ul class="deck-cards" aria-label="Pontos desta tela">
+                <li>
+                    <h2>Entender a rotina</h2>
+                    <p>Percorrer uma OS com Vinícius, PCP e as demais áreas envolvidas. Identificar os documentos, responsáveis, aprovações e exceções.</p>
+                </li>
+                <li>
+                    <h2>Validar o desenho</h2>
+                    <p>Revisar com André o fluxo atual e o proposto. Registrar quem decide, quais dados são obrigatórios e o que fazer quando a rotina sai do previsto.</p>
+                </li>
+                <li>
+                    <h2>Testar e capacitar</h2>
+                    <p>Prototipar o fluxo, testar com quem executa a rotina e ajustar. A capacitação usa os mesmos casos e tarefas do piloto.</p>
+                </li>
+            </ul>
+
+            <p class="deck-note">A oficina entrega um mapa do fluxo, uma lista de decisões e os critérios de aceite do piloto.</p>
+        </main>
+
+        <nav class="deck-footer" aria-label="Anterior e próxima">
+            <a href="slide-3.html">← Anterior</a>
+            <span class="deck-counter">Tela 3 de 8</span>
+            <a class="deck-next" href="slide-5.html">Próxima →</a>
+        </nav>
     </div>
-
-    <div class="v6-dual-panel">
-        <!-- Lado Esquerdo: Consultoria Operacional e de TI -->
-        <div class="v6-pillar-panel">
-            <div class="v6-panel-header">
-                <div class="v6-mod-ico"><i class="fa-solid fa-compass-drafting"></i></div>
-                <div>
-                    <span class="mono-accent">SERVIÇO DE CONSULTORIA DOT</span>
-                    <h3>Organização Antes da Automação</h3>
-                </div>
-            </div>
-            <p class="v6-panel-lead">
-                Automatizar um processo desorganizado só acelera o erro. Por isso, o pacote de <strong>R$ 60.000</strong> já incorpora consultoria prática de operação, dados e infraestrutura:
-            </p>
-            <div class="v6-step-cards">
-                <div class="v6-step-mini">
-                    <i class="fa-solid fa-diagram-project"></i>
-                    <div>
-                        <h4>Mapeamento de Fluxos Internos</h4>
-                        <p>Revisão ponta a ponta do ciclo Orçamento → Compras → OS → Financeiro para eliminar retrabalho e controles paralelos.</p>
-                    </div>
-                </div>
-                <div class="v6-step-mini">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                    <div>
-                        <h4>Diagnóstico de Perfil de Supply (NF-e)</h4>
-                        <p>Auditoria das notas fiscais históricas da VETEC para estruturar o catálogo de insumos, curva ABC e inteligência de compras.</p>
-                    </div>
-                </div>
-                <div class="v6-step-mini">
-                    <i class="fa-solid fa-network-wired"></i>
-                    <div>
-                        <h4>Consultoria de Infraestrutura & Segurança</h4>
-                        <p>Dimensionamento de servidor/nuvem, política de backups automáticos, controle de acessos por perfil e continuidade operacional.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Lado Direito: Capacitação do Time -->
-        <div class="v6-pillar-panel v6-panel-green">
-            <div class="v6-panel-header">
-                <div class="v6-mod-ico ico-green"><i class="fa-solid fa-graduation-cap"></i></div>
-                <div>
-                    <span class="mono-accent">ADOÇÃO GARANTIDA • SEM RESISTÊNCIA</span>
-                    <h3>Programa de Capacitação do Time</h3>
-                </div>
-            </div>
-            <p class="v6-panel-lead">
-                O maior risco na implantação do Aether não é técnico — é a equipe não usar. Conduzimos um treinamento segmentado para a realidade de cada função:
-            </p>
-            <div class="v6-tracks">
-                <div class="v6-track-item">
-                    <span class="status-pill pill-info">TRILHA 01 • DIRETORIA</span>
-                    <p>Leitura de indicadores em tempo real, análise de margens por OS, inteligência de Supply e aprovações pelo celular.</p>
-                </div>
-                <div class="v6-track-item">
-                    <span class="status-pill pill-ok">TRILHA 02 • ADM, COMPRAS & RH</span>
-                    <p>Rotinas de orçamento, importação de XML/NF-e, gestão de estoque, fluxo financeiro e alertas de conformidade de NRs.</p>
-                </div>
-                <div class="v6-track-item">
-                    <span class="status-pill pill-warn">TRILHA 03 • CHÃO DE FÁBRICA</span>
-                    <p>Treinamento prático e direto ao ponto no tablet/terminal para apontamento de horas sem complicar o dia a dia operacional.</p>
-                </div>
-            </div>
-            <div class="v6-support-footer">
-                <span><i class="fa-solid fa-video"></i> Vídeos curtos por rotina</span>
-                <span><i class="fa-solid fa-book-open"></i> Guias rápidos de operação</span>
-                <span><i class="fa-solid fa-headset"></i> Acompanhamento no Go-Live</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-    <script src="slides-config.js"></script>
-    <script src="script.js"></script>
 </body>
 </html>

@@ -2,56 +2,50 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Próximos Passos | Aether</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Próxima decisão | DOT para VETEC</title>
+    <link rel="stylesheet" href="apresentacao.css">
+    <script defer src="slides-config.js"></script>
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="side-nav"></nav>
+<body class="vetec-deck">
+    <div class="deck-frame">
+        <header class="deck-header">
+            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
+                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
+            </a>
+            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
+            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+        </header>
 
-    <section class="container hidden closing-section">
-        
-        <!-- Ícone Central de Conclusão -->
-        <div class="closing-badge">
-            <i class="fa-solid fa-power-off"></i>
-        </div>
+        <main id="conteudo" class="deck-content">
+            <p class="deck-kicker">Próximos passos</p>
+            <h1>Vamos escolher a primeira OS juntos?</h1>
+            <p class="deck-intro">O objetivo da reunião é combinar o primeiro caso de trabalho e o que precisamos aprender com ele.</p>
 
-        <!-- Título Principal -->
-        <h2 class="closing-title">O Início da <span class="text-gradient">Transformação</span></h2>
-        <p class="closing-subtitle">A base está pronta. O próximo passo é a execução.</p>
+            <ul class="deck-cards" aria-label="Pontos desta tela">
+                <li>
+                    <h2>Escolher um caso</h2>
+                    <p>Selecionar com André e Vinícius uma OS representativa, de preferência encerrada, e a programação do PCP que a acompanhou.</p>
+                </li>
+                <li>
+                    <h2>Indicar os responsáveis</h2>
+                    <p>Combinar quem participa da oficina e quem valida o fluxo em cada área.</p>
+                </li>
+                <li>
+                    <h2>Marcar a oficina</h2>
+                    <p>Revisar orçamento, desenho, materiais, apontamentos e aprovações que a VETEC puder compartilhar para preparar o piloto.</p>
+                </li>
+            </ul>
 
-        <!-- Linha de Próximos Passos (Horizontal) -->
-        <div class="closing-steps">
-            
-            <div class="closing-step">
-                <div class="step-dot"></div>
-                <h4>Validação do Escopo</h4>
-                <p>Aprovação do cronograma, infraestrutura (Nuvem ou Local) e módulos pela diretoria.</p>
-            </div>
+            <p class="deck-note">Ao final da oficina, teremos um fluxo para revisar e uma lista de critérios para testar.</p>
+        </main>
 
-            <div class="closing-step">
-                <div class="step-dot"></div>
-                <h4>Comitê de Implantação</h4>
-                <p>Nomeação dos líderes de Engenharia, PCP, Produção e RH para acompanhar o projeto.</p>
-            </div>
-
-            <div class="closing-step">
-                <div class="step-dot"></div>
-                <h4>Kickoff da Fase 1</h4>
-                <p>Início imediato da organização de dados e cadastros mestres do sistema.</p>
-            </div>
-
-        </div>
-
-        <!-- Frase Final de Impacto -->
-        <div class="closing-quote-large">
-            <i class="fa-solid fa-quote-left"></i>
-            <p>A Vetec já tem a precisão da usinagem.<br>O Aether traz a <strong>precisão da gestão</strong>.</p>
-        </div>
-
-    </section>
-
-    <script src="slides-config.js"></script>
-    <script src="script.js"></script>
+        <nav class="deck-footer" aria-label="Anterior e próxima">
+            <a href="slide-quem-somos.html">← Anterior</a>
+            <span class="deck-counter">Tela 8 de 8</span>
+            <a class="deck-next" href="slide-modulos-detalhados.html">Ver apêndice →</a>
+        </nav>
+    </div>
 </body>
 </html>

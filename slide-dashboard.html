@@ -2,224 +2,48 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard Executivo | Aether</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Indicadores | DOT para VETEC</title>
+    <link rel="stylesheet" href="apresentacao.css">
+    <script defer src="slides-config.js"></script>
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="side-nav"></nav>
+<body class="vetec-deck">
+    <div class="deck-frame">
+        <header class="deck-header">
+            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
+                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
+            </a>
+            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
+            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+        </header>
 
-    <section class="container hidden">
-        
-        <div class="vetec-slide-top" style="margin-bottom: 1.25rem;">
-            <div>
-                <span class="mono-kicker">// VISÃO DA DIRETORIA // TEMPO REAL</span>
-                <h2 class="title-section" style="border: none; padding: 0; font-size: 2.2rem; margin-top: 0.35rem; margin-bottom: 0.25rem;">
-                    <i class="fa-solid fa-gauge-high"></i> Dashboard Executivo Vetec
-                </h2>
-                <p class="subtitle" style="padding: 0; margin-bottom: 0;">Faturamento, margem real por OS, gargalos de fábrica e conformidade de RH em uma única tela.</p>
-            </div>
+        <main id="conteudo" class="deck-content">
+            <p class="deck-kicker">Visibilidade da operação</p>
+            <h1>O que a VETEC poderá acompanhar</h1>
+            <p class="deck-intro">O piloto ajuda a definir quais dados já existem, quem os atualiza e com que frequência podem aparecer nos painéis.</p>
 
-            <div class="hmi-controls" role="group" aria-label="Período do Dashboard">
-                <button class="hmi-btn active" type="button" data-dash-period="mes">
-                    <i class="fa-regular fa-calendar"></i> Mês Atual
-                </button>
-                <button class="hmi-btn" type="button" data-dash-period="trimestre">
-                    <i class="fa-solid fa-chart-column"></i> Trimestre
-                </button>
-            </div>
-        </div>
+            <ul class="deck-cards" aria-label="Pontos desta tela">
+                <li>
+                    <h2>Diretoria</h2>
+                    <p>Prazo previsto, etapa atual, impedimentos e desvio de materiais e horas por OS. Cada indicador tem fonte e horário da última atualização.</p>
+                </li>
+                <li>
+                    <h2>Chão de fábrica</h2>
+                    <p>Fila de trabalho, etapa e impedimento, em uma visualização que a operação possa usar no turno.</p>
+                </li>
+                <li>
+                    <h2>Depois do piloto</h2>
+                    <p>Usar o aprendizado para priorizar expansões com André, conforme a qualidade dos dados e as necessidades das áreas.</p>
+                </li>
+            </ul>
+        </main>
 
-        <!-- Painel HMI do Dashboard Executivo -->
-        <div class="hmi-panel" style="max-width: 1100px;">
-            <div class="hmi-header">
-                <div class="hmi-status">
-                    <span class="pulse-dot"></span>
-                    <span>DIRETORIA // PAINEL CONSOLIDADO</span>
-                </div>
-                <div class="hmi-title">VETEC // EXECUTIVE BI</div>
-                <div class="hmi-version" id="dash-period-label">PERÍODO: NOV / 2026</div>
-            </div>
-
-            <div class="dash-body">
-                <!-- Linha 1: 4 KPIs Executivos -->
-                <div class="dash-kpi-grid">
-                    <div class="dash-kpi-card">
-                        <span class="tel-label">FATURAMENTO REALIZADO</span>
-                        <strong class="dash-kpi-num" id="dash-fat">R$ 342.800</strong>
-                        <span class="dash-kpi-trend trend-ok" id="dash-fat-trend"><i class="fa-solid fa-arrow-trend-up"></i> 104% da meta</span>
-                    </div>
-
-                    <div class="dash-kpi-card">
-                        <span class="tel-label">MARGEM LÍQUIDA MÉDIA / OS</span>
-                        <strong class="dash-kpi-num" id="dash-margem">28,4%</strong>
-                        <span class="dash-kpi-trend trend-ok" id="dash-margem-trend"><i class="fa-solid fa-check"></i> Orçado: 26,0%</span>
-                    </div>
-
-                    <div class="dash-kpi-card">
-                        <span class="tel-label">ENTREGAS NO PRAZO (OTIF)</span>
-                        <strong class="dash-kpi-num" id="dash-otif">94,2%</strong>
-                        <span class="dash-kpi-trend trend-ok" id="dash-otif-trend"><i class="fa-solid fa-clock"></i> 16 de 17 OSs</span>
-                    </div>
-
-                    <div class="dash-kpi-card">
-                        <span class="tel-label">EQUIPE LIBERADA (RH &amp; NRs)</span>
-                        <strong class="dash-kpi-num" id="dash-rh">98,4%</strong>
-                        <span class="dash-kpi-trend trend-warn" id="dash-rh-trend"><i class="fa-solid fa-triangle-exclamation"></i> 1 ASO p/ renovar</span>
-                    </div>
-                </div>
-
-                <!-- Linha 2: Gráfico Previsto vs. Realizado + Tabela de OSs Ativas -->
-                <div class="dash-main-grid">
-                    
-                    <!-- Esquerda: Rentabilidade & Custo Orçado vs Realizado -->
-                    <div class="dash-box">
-                        <div class="dash-box-title">
-                            <h4><i class="fa-solid fa-chart-bar"></i> Custo por OS — Orçado vs. Realizado</h4>
-                            <span class="mono-muted">Base: M.O. + Material</span>
-                        </div>
-
-                        <div class="dash-bars">
-                            <div class="dash-bar-item">
-                                <div class="dash-bar-head">
-                                    <span><strong>OS-041</strong> • Eixo Britador (Usinagem)</span>
-                                    <span class="mono-accent" id="bar-041-txt">86% do orçamento</span>
-                                </div>
-                                <div class="bar-track"><div class="bar-fill bar-return" id="bar-041" style="width: 86%;"></div></div>
-                            </div>
-
-                            <div class="dash-bar-item">
-                                <div class="dash-bar-head">
-                                    <span><strong>OS-044</strong> • Estrutura Caldeiraria</span>
-                                    <span class="mono-accent" id="bar-044-txt">92% do orçamento</span>
-                                </div>
-                                <div class="bar-track"><div class="bar-fill bar-investment" id="bar-044" style="width: 92%;"></div></div>
-                            </div>
-
-                            <div class="dash-bar-item">
-                                <div class="dash-bar-head">
-                                    <span><strong>OS-049</strong> • Parada Programada Planta B</span>
-                                    <span style="font-family: 'JetBrains Mono', monospace; color: #FBBF24; font-size: 0.75rem;" id="bar-049-txt">106% (alerta HH)</span>
-                                </div>
-                                <div class="bar-track"><div class="bar-fill" id="bar-049" style="width: 100%; background: var(--warn-amber);"></div></div>
-                            </div>
-
-                            <div class="dash-bar-item" style="margin-bottom: 0;">
-                                <div class="dash-bar-head">
-                                    <span><strong>OS-052</strong> • Reforma Redutor Industrial</span>
-                                    <span class="mono-accent" id="bar-052-txt">74% do orçamento</span>
-                                </div>
-                                <div class="bar-track"><div class="bar-fill bar-return" id="bar-052" style="width: 74%;"></div></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Direita: Radar de OSs & Gargalos em Tempo Real -->
-                    <div class="dash-box">
-                        <div class="dash-box-title">
-                            <h4><i class="fa-solid fa-list-check"></i> Radar de Produção &amp; Margem</h4>
-                            <span class="mono-muted">Atualização contínua</span>
-                        </div>
-
-                        <table class="vetec-table dash-table">
-                            <thead>
-                                <tr>
-                                    <th>OS</th>
-                                    <th>Etapa Atual</th>
-                                    <th>Avanço</th>
-                                    <th>Margem</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td><strong>OS-041</strong></td>
-                                    <td>Tornearia CNC</td>
-                                    <td class="mono-accent">85%</td>
-                                    <td><span class="status-pill pill-ok">31,2%</span></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>OS-044</strong></td>
-                                    <td>Solda &amp; Acabam.</td>
-                                    <td class="mono-accent">68%</td>
-                                    <td><span class="status-pill pill-ok">27,5%</span></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>OS-049</strong></td>
-                                    <td>Montagem Campo</td>
-                                    <td class="mono-accent">90%</td>
-                                    <td><span class="status-pill pill-warn">18,4%</span></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>OS-052</strong></td>
-                                    <td>Inspeção Qualid.</td>
-                                    <td class="mono-accent">95%</td>
-                                    <td><span class="status-pill pill-ok">34,0%</span></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="hmi-footer" style="padding: 12px 20px;">
-                <span class="tel-label"><i class="fa-solid fa-bolt" style="color: var(--accent-blue);"></i> DADOS ALIMENTADOS AUTOMATICAMENTE POR ENGENHARIA, PCP, ESTOQUE, RH E FINANCEIRO</span>
-                <span class="tel-label" style="color: var(--success-green);">ZERO PLANILHAS MANUAIS</span>
-            </div>
-        </div>
-
-    </section>
-
-    <script src="slides-config.js"></script>
-    <script src="script.js"></script>
-    <script>
-        (function() {
-            const periods = {
-                mes: {
-                    label: 'PERÍODO: NOV / 2026',
-                    fat: 'R$ 342.800',
-                    fatTrend: '<i class="fa-solid fa-arrow-trend-up"></i> 104% da meta',
-                    margem: '28,4%',
-                    margemTrend: '<i class="fa-solid fa-check"></i> Orçado: 26,0%',
-                    otif: '94,2%',
-                    otifTrend: '<i class="fa-solid fa-clock"></i> 16 de 17 OSs',
-                    rh: '98,4%',
-                    rhTrend: '<i class="fa-solid fa-triangle-exclamation"></i> 1 ASO p/ renovar'
-                },
-                trimestre: {
-                    label: 'PERÍODO: 4º TRIMESTRE / 2026',
-                    fat: 'R$ 1.048.500',
-                    fatTrend: '<i class="fa-solid fa-arrow-trend-up"></i> +14,2% vs. T3',
-                    margem: '29,1%',
-                    margemTrend: '<i class="fa-solid fa-check"></i> +3,1 p.p. no ano',
-                    otif: '95,8%',
-                    otifTrend: '<i class="fa-solid fa-clock"></i> 46 de 48 OSs',
-                    rh: '99,1%',
-                    rhTrend: '<i class="fa-solid fa-shield-halved"></i> Zero bloqueios'
-                }
-            };
-
-            document.querySelectorAll('[data-dash-period]').forEach((btn) => {
-                btn.addEventListener('click', () => {
-                    const key = btn.getAttribute('data-dash-period');
-                    const d = periods[key];
-                    if (!d) return;
-
-                    document.querySelectorAll('[data-dash-period]').forEach((b) => b.classList.remove('active'));
-                    btn.classList.add('active');
-
-                    document.getElementById('dash-period-label').textContent = d.label;
-                    document.getElementById('dash-fat').textContent = d.fat;
-                    document.getElementById('dash-fat-trend').innerHTML = d.fatTrend;
-                    document.getElementById('dash-margem').textContent = d.margem;
-                    document.getElementById('dash-margem-trend').innerHTML = d.margemTrend;
-                    document.getElementById('dash-otif').textContent = d.otif;
-                    document.getElementById('dash-otif-trend').innerHTML = d.otifTrend;
-                    document.getElementById('dash-rh').textContent = d.rh;
-                    document.getElementById('dash-rh-trend').innerHTML = d.rhTrend;
-                });
-            });
-        })();
-    </script>
+        <nav class="deck-footer" aria-label="Anterior e próxima">
+            <a href="slide-6.html">← Anterior</a>
+            <span class="deck-counter">Tela 6 de 8</span>
+            <a class="deck-next" href="slide-quem-somos.html">Próxima →</a>
+        </nav>
+    </div>
 </body>
 </html>

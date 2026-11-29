@@ -2,184 +2,66 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aether by DOT — Detalhamento dos Módulos</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Módulos | DOT para VETEC</title>
+    <link rel="stylesheet" href="apresentacao.css">
+    <script defer src="slides-config.js"></script>
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="side-nav"></nav>
+<body class="vetec-deck">
+    <div class="deck-frame">
+        <header class="deck-header">
+            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
+                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
+            </a>
+            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
+            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+        </header>
 
-    <section id="modulos-detalhados" class="container">
-    <div class="vetec-slide-top">
-        <div>
-            <span class="mono-kicker"><i class="fa-solid fa-cubes"></i> ARQUITETURA FUNCIONAL • AETHER</span>
-            <h2 class="title-section"><i class="fa-solid fa-sitemap"></i> Detalhamento dos Módulos Entregues</h2>
-            <p class="subtitle">Cada setor ganha ferramentas específicas e conectadas — destaque para a Inteligência de Supply baseada em NF-e.</p>
-        </div>
-        <div class="hmi-controls" data-v6-tabs="modulos">
-            <button type="button" class="hmi-btn active" data-v6-target="mod-core"><i class="fa-solid fa-industry"></i> Operação & OS</button>
-            <button type="button" class="hmi-btn" data-v6-target="mod-supply"><i class="fa-solid fa-chart-pie"></i> Supply & NF-e</button>
-            <button type="button" class="hmi-btn" data-v6-target="mod-gestao"><i class="fa-solid fa-briefcase"></i> Financeiro, RH & BI</button>
-        </div>
+        <main id="conteudo" class="deck-content">
+            <p class="deck-kicker">Apêndice · Escopo proposto</p>
+            <h1>Frentes para evolução do ERP</h1>
+            <p class="deck-intro">O fluxo da OS orienta a escolha do que entra primeiro. As demais frentes dependem de validação com a VETEC.</p>
+
+            <ul class="deck-cards" aria-label="Pontos desta tela">
+                <li>
+                    <h2>Comercial e orçamentos</h2>
+                    <p>Composição de materiais, serviços e horas por função, revisão e aprovação do orçamento.</p>
+                </li>
+                <li>
+                    <h2>Engenharia, PCP e OS</h2>
+                    <p>Desenho vigente, programação de equipe e máquinas, sequência de etapas e acompanhamento de prazos.</p>
+                </li>
+                <li>
+                    <h2>Chão de fábrica e qualidade</h2>
+                    <p>Apontamento de horas e consumo, registro de impedimentos e inspeção vinculada à OS.</p>
+                </li>
+                <li>
+                    <h2>Estoque, compras e análise de suprimentos</h2>
+                    <p>Requisição e recebimento por OS, conferência de XMLs de entrada e análise de recorrência para orientar cotações.</p>
+                </li>
+                <li>
+                    <h2>Financeiro e custos</h2>
+                    <p>Comparação entre custo orçado e realizado, com regras de apropriação e rateio a validar.</p>
+                </li>
+                <li>
+                    <h2>Pessoas, SST e EPIs</h2>
+                    <p>Controle de treinamentos e documentos, situação para alocação e histórico de entrega de EPIs, conforme permissões.</p>
+                </li>
+                <li>
+                    <h2>Indicadores e gestão</h2>
+                    <p>Painéis para diretoria e operação, com fontes, atualização e indicadores definidos durante os testes.</p>
+                </li>
+            </ul>
+
+            <p class="deck-note">Emissão fiscal e demais integrações dependem de validação técnica e de escopo próprio.</p>
+        </main>
+
+        <nav class="deck-footer" aria-label="Anterior e próxima">
+            <a href="slide-10.html">← Voltar à apresentação</a>
+            <span class="deck-counter">Apêndice 1 de 2</span>
+            <a class="deck-next" href="slide-8.html">Ver investimento →</a>
+        </nav>
     </div>
-
-    <!-- ABA 1: OPERAÇÃO, COMERCIAL E CHÃO DE FÁBRICA -->
-    <div class="v6-tab-view active" data-v6-panel="modulos" data-v6-id="mod-core">
-        <div class="v6-mod-grid-3">
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-file-invoice-dollar"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 01</span>
-                        <h3>Comercial & Orçamentos</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Composição estruturada de materiais, horas técnicas, terceiros e BDI.</li>
-                    <li>Histórico de revisões e conversão em 1 clique do orçamento aprovado para OS.</li>
-                    <li>Comparativo automático entre <strong>custo orçado vs. custo realizado</strong>.</li>
-                    <li>Funil de propostas comerciais com taxa de conversão e margem projetada.</li>
-                </ul>
-            </div>
-
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-clipboard-check"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 02</span>
-                        <h3>Engenharia, PCP & OS</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Centralização de Ordens de Serviço com centro de custos dedicado.</li>
-                    <li>Cronograma de etapas, prazos de entrega e alertas de desvio em tempo real.</li>
-                    <li>Repositório técnico por OS (desenhos, memoriais, fotos e medições).</li>
-                    <li>Rastreabilidade de insumos requisitados e horas consumidas por projeto.</li>
-                </ul>
-            </div>
-
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-tablet-screen-button"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 03</span>
-                        <h3>Chão de Fábrica (Tablet/PC)</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Interface simplificada de alto contraste para apontamento rápido de início/pausa/fim.</li>
-                    <li>Registro real de horas-homem por colaborador, etapa e equipamento.</li>
-                    <li>Identificação imediata de gargalos, retrabalhos e horas improdutivas.</li>
-                    <li>Eliminação de fichas de papel e redigitação manual no fim do mês.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <!-- ABA 2: ESTOQUE, COMPRAS & DESTAQUE SUPPLY (PERFIL DA EMPRESA VIA NF-e) -->
-    <div class="v6-tab-view" data-v6-panel="modulos" data-v6-id="mod-supply">
-        <div class="v6-supply-layout">
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-boxes-stacked"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 04</span>
-                        <h3>Estoque & Compras Integradas</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Leitura automática de <strong>XML de NF-e</strong> com baixa e entrada vinculada à OS.</li>
-                    <li>Controle de estoque mínimo, ponto de pedido e rastreio de consumo por obra.</li>
-                    <li>Fluxo de cotação comparativa entre fornecedores com aprovação da diretoria.</li>
-                    <li>Histórico de preço pago por item para travar aumentos silenciosos de fornecedores.</li>
-                </ul>
-            </div>
-
-            <!-- DESTAQUE: FERRAMENTA DE ANÁLISE DE PERFIL DE SUPPLY -->
-            <div class="v6-supply-highlight">
-                <div class="v6-supply-badge"><i class="fa-solid fa-star"></i> DIFERENCIAL ESTRATÉGICO INCLUSO</div>
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico ico-green"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-                    <div>
-                        <span class="mono-accent">INTELIGÊNCIA DE SUPPLY • MOTOR XML/NF-e</span>
-                        <h3>Análise de Perfil de Compras da Empresa</h3>
-                    </div>
-                </div>
-                <p class="v6-supply-desc">
-                    Ferramenta analítica proprietária que processa o histórico fiscal da VETEC Engenharia Industrial para transformar notas fiscais paradas em <strong>estratégia ativa de suprimentos e negociação</strong>:
-                </p>
-                <div class="v6-supply-bullets">
-                    <div><i class="fa-solid fa-chart-line"></i> <strong>Curva ABC Real:</strong> quais itens e insumos concentram 80% do caixa de compras.</div>
-                    <div><i class="fa-solid fa-handshake"></i> <strong>Mapa de Fornecedores:</strong> dependência, dispersão de preços e margem para negociação em volume.</div>
-                    <div><i class="fa-solid fa-calendar-check"></i> <strong>Sazonalidade & Compra Programada:</strong> previsão de demanda para evitar compras emergenciais caras.</div>
-                    <div><i class="fa-solid fa-triangle-exclamation"></i> <strong>Alerta de Variação:</strong> detecção automática de inflação por SKU/NCM entre compras.</div>
-                </div>
-                <div class="v6-nf-callout">
-                    <i class="fa-solid fa-file-code"></i>
-                    <div>
-                        <strong>Etapa de Calibração (Próximo Passo):</strong> para gerar o diagnóstico completo e calibrar a inteligência de Supply à realidade da VETEC, precisaremos de uma <strong>base ampliada de XMLs/NFs de entrada</strong> dos últimos meses logo no início da Fase 1.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ABA 3: FINANCEIRO, RH E DASHBOARD EXECUTIVO -->
-    <div class="v6-tab-view" data-v6-panel="modulos" data-v6-id="mod-gestao">
-        <div class="v6-mod-grid-3">
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-sack-dollar"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 05</span>
-                        <h3>Financeiro & Custos Reais</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Contas a pagar e receber integradas às OS e notas fiscais lançadas.</li>
-                    <li>Fluxo de caixa projetado vs. realizado.</li>
-                    <li>DRE de <strong>lucratividade real por contrato/obra</strong>.</li>
-                    <li>Rateio de custos fixos e visualização clara de ponto de equilíbrio.</li>
-                </ul>
-            </div>
-
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-users-gear"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 06</span>
-                        <h3>RH, Equipe & Conformidade</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Prontuário digital de colaboradores com controle de ASO, NRs e certificações.</li>
-                    <li>Alertas automáticos de vencimento de treinamentos obrigatórios e EPIs.</li>
-                    <li>Alocação de equipe por OS/obra e integração com custo de mão de obra.</li>
-                    <li>Visibilidade de horas extras, banco de horas e produtividade por setor.</li>
-                </ul>
-            </div>
-
-            <div class="v6-mod-card">
-                <div class="v6-mod-head">
-                    <div class="v6-mod-ico"><i class="fa-solid fa-gauge-high"></i></div>
-                    <div>
-                        <span class="mono-accent">MÓDULO 07</span>
-                        <h3>Dashboard Executivo & Mobile</h3>
-                    </div>
-                </div>
-                <ul class="v6-mod-list">
-                    <li>Painel de comando em tempo real acessível no computador.</li>
-                    <li>Aprovações rápidas de compras e orçamentos direto do smartphone.</li>
-                    <li>Alertas críticos automáticos: desvios de margem, atrasos e estoque baixo.</li>
-                    <li>Visão limpa para a diretoria decidir fora do escritório com segurança.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-    <script src="slides-config.js"></script>
-    <script src="script.js"></script>
 </body>
 </html>

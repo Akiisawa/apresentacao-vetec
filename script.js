@@ -19,6 +19,9 @@ document.addEventListener("DOMContentLoaded", function() {
             link.href = slide.file;
             link.className = 'nav-dot' + (idx === indexAtual ? ' active' : '');
             link.setAttribute('data-label', slide.label);
+            link.setAttribute('aria-label', slide.label);
+            link.title = slide.label;
+            if (idx === indexAtual) link.setAttribute('aria-current', 'page');
             sideNav.appendChild(link);
         });
     }
@@ -45,7 +48,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // 2. Navegação por Setas do Teclado (100% guiada por slides-config.js)
     window.addEventListener('keydown', function(e) {
-        if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+        if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey ||
+            ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
 
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
             window.nextSlide();
@@ -57,6 +61,8 @@ document.addEventListener("DOMContentLoaded", function() {
             window.location.href = slidesAtivos[slidesAtivos.length - 1].file;
         }
     });
+
+    if (document.body.classList.contains('vetec-deck')) return;
 
     // 3. Lógica do Simulador HMI (suporta slide dedicado via data-mode="chaos" ou data-mode="erp")
     const ecoCanvas = document.getElementById('ecosystemCanvas');

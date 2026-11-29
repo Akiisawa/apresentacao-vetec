@@ -2,77 +2,56 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caso de Uso | Aether</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jornada da OS | DOT para VETEC</title>
+    <link rel="stylesheet" href="apresentacao.css">
+    <script defer src="slides-config.js"></script>
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="side-nav"></nav>
+<body class="vetec-deck">
+    <div class="deck-frame">
+        <header class="deck-header">
+            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
+                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
+            </a>
+            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
+            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+        </header>
 
-    <!-- CONTEÚDO DO SLIDE -->
-    <section class="container hidden">
-        
-        <div style="margin-bottom: 3rem;">
-            <h2 class="title-section"><i class="fa-solid fa-route"></i> Exemplo Prático: A Jornada de uma OS</h2>
-            <p class="subtitle">Da solicitação do cliente à entrega, com rastreabilidade total.</p>
-        </div>
+        <main id="conteudo" class="deck-content">
+            <p class="deck-kicker">Demonstração com dados ilustrativos</p>
+            <h1>Uma ordem de serviço, do orçamento ao encerramento</h1>
+            <p class="deck-intro">Exemplo para discussão. A VETEC escolhe o caso de referência e confirma as etapas e aprovações.</p>
 
-        <!-- TIMELINE HORIZONTAL -->
-        <div class="timeline-horizontal">
-            
-            <!-- Etapa 1 -->
-            <div class="timeline-step">
-                <div class="step-icon">
-                    <i class="fa-solid fa-pen-ruler"></i>
-                </div>
-                <div class="step-content">
-                    <span class="step-number">01</span>
-                    <h3>Vendas &amp; Engenharia</h3>
-                    <p>Pedido aprovado gera a <strong>OS automática</strong>. Engenharia anexa o desenho revisado e a lista de materiais (BOM).</p>
-                </div>
-            </div>
+            <ol class="deck-cards deck-journey" aria-label="Etapas da ordem de serviço">
+                <li>
+                    <span class="deck-step" aria-hidden="true">01</span>
+                    <h2>Orçar e abrir</h2>
+                    <p>Registrar desenho e revisão, estimar materiais, serviços e horas por função. O orçamento aprovado vira referência para a OS.</p>
+                </li>
+                <li>
+                    <span class="deck-step" aria-hidden="true">02</span>
+                    <h2>Planejar e preparar</h2>
+                    <p>PCP verifica equipe, máquina e prazo. O estoque confirma o que está disponível e compras recebe a requisição de itens em falta.</p>
+                </li>
+                <li>
+                    <span class="deck-step" aria-hidden="true">03</span>
+                    <h2>Executar e apontar</h2>
+                    <p>A fábrica registra início, andamento, horas e materiais consumidos. Uma divergência de desenho ou falta de insumo fica registrada com responsável.</p>
+                </li>
+                <li>
+                    <span class="deck-step" aria-hidden="true">04</span>
+                    <h2>Conferir e encerrar</h2>
+                    <p>Registrar a inspeção e a liberação, comparar previsto com realizado e deixar o histórico disponível para a próxima cotação.</p>
+                </li>
+            </ol>
+        </main>
 
-            <!-- Etapa 2 -->
-            <div class="timeline-step">
-                <div class="step-icon">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                </div>
-                <div class="step-content">
-                    <span class="step-number">02</span>
-                    <h3>Compras &amp; PCP</h3>
-                    <p>O sistema aciona <strong>compras automáticas</strong> para itens em falta. O PCP planeja a capacidade das máquinas.</p>
-                </div>
-            </div>
-
-            <!-- Etapa 3 -->
-            <div class="timeline-step">
-                <div class="step-icon">
-                    <i class="fa-solid fa-industry"></i>
-                </div>
-                <div class="step-content">
-                    <span class="step-number">03</span>
-                    <h3>Produção &amp; Qualidade</h3>
-                    <p>Apontamento em tempo real no chão de fábrica (usinagem e solda). Laudo de inspeção <strong>vinculado à OS</strong>.</p>
-                </div>
-            </div>
-
-            <!-- Etapa 4 -->
-            <div class="timeline-step">
-                <div class="step-icon">
-                    <i class="fa-solid fa-truck-fast"></i>
-                </div>
-                <div class="step-content">
-                    <span class="step-number">04</span>
-                    <h3>Expedição &amp; Faturamento</h3>
-                    <p>Emissão da NF com base no que foi produzido. O cliente recebe o <strong>status de entrega atualizado</strong>.</p>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-    <script src="slides-config.js"></script>
-    <script src="script.js"></script>
+        <nav class="deck-footer" aria-label="Anterior e próxima">
+            <a href="slide-consultoria-capacitacao.html">← Anterior</a>
+            <span class="deck-counter">Tela 4 de 8</span>
+            <a class="deck-next" href="slide-6.html">Próxima →</a>
+        </nav>
+    </div>
 </body>
 </html>

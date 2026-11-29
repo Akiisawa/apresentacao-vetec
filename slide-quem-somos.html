@@ -2,119 +2,44 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aether by DOT — Quem Conduz o Projeto</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Equipe | DOT para VETEC</title>
+    <link rel="stylesheet" href="apresentacao.css">
+    <script defer src="slides-config.js"></script>
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <nav class="side-nav"></nav>
+<body class="vetec-deck">
+    <div class="deck-frame">
+        <header class="deck-header">
+            <a class="deck-brand" href="index.html" aria-label="DOT, voltar ao início">
+                <img src="logo-dot-icon.svg" alt="" width="26" height="30"> DOT
+            </a>
+            <nav class="side-nav" aria-label="Telas da apresentação"></nav>
+            <a class="deck-appendix" href="slide-modulos-detalhados.html">Apêndice</a>
+        </header>
 
-    <section id="quem-somos" class="container v75-dot-section">
-    <div class="vetec-slide-top v75-head">
-        <div>
-            <span class="mono-kicker"><i class="fa-solid fa-cube"></i> QUEM ESTÁ POR TRÁS DO AETHER</span>
-            <h2 class="title-section"><i class="fa-solid fa-users"></i> Conheça a DOT & Quem Conduz o Projeto</h2>
-            <p class="subtitle">Atendimento direto com os fundadores — quem desenha a arquitetura acompanha a operação do início ao Go-Live.</p>
-        </div>
-        <div class="vetec-kpi-strip">
-            <div class="vetec-kpi-box">
-                <span class="tel-label">PLATAFORMA</span>
-                <span class="tel-value">Aether</span>
-            </div>
-            <div class="vetec-kpi-box">
-                <span class="tel-label">ATENDIMENTO</span>
-                <span class="tel-value success">Direto c/ Sócios</span>
-            </div>
-        </div>
+        <main id="conteudo" class="deck-content">
+            <p class="deck-kicker">DOT · Design, Operação e Tecnologia</p>
+            <h1>Uma equipe para acompanhar a implantação</h1>
+            <p class="deck-intro">Elias e Paulo Henrique conduzem juntos o projeto, da primeira oficina aos testes com a equipe da VETEC.</p>
+
+            <ul class="deck-cards" aria-label="Pontos desta tela">
+                <li>
+                    <h2>Operação industrial e TI</h2>
+                    <p>Nossa equipe traz experiência em almoxarifado, suprimentos, programação de manutenção e infraestrutura de TI.</p>
+                </li>
+                <li>
+                    <h2>Processos, protótipos e adoção</h2>
+                    <p>A proposta de trabalho combina observação da rotina, desenho de fluxos e telas, validação com os usuários e capacitação por função.</p>
+                </li>
+            </ul>
+        </main>
+
+        <nav class="deck-footer" aria-label="Anterior e próxima">
+            <a href="slide-dashboard.html">← Anterior</a>
+            <span class="deck-counter">Tela 7 de 8</span>
+            <a class="deck-next" href="slide-10.html">Próxima →</a>
+        </nav>
     </div>
-
-    <!-- BANNER INSTITUCIONAL DA DOT -->
-    <div class="v75-dot-banner">
-        <div class="v75-dot-brand">
-            <div class="v75-dot-logo-box"><svg class="v75-dot-svg" viewBox="0 0 100 116" fill="currentColor" aria-hidden="true">
-    <path d="M 0.0 45.2 L 0.0 87.0 L 49.2 115.5 L 51.4 115.2 L 79.3 73.4 L 71.8 60.7 L 47.7 98.1 L 14.6 78.6 L 14.6 69.0 Z"/>
-    <path d="M 52.9 21.4 L 52.0 23.2 L 85.8 78.0 L 74.9 85.4 L 58.5 110.8 L 99.1 87.3 L 99.4 75.2 L 74.3 33.4 Z"/>
-    <path d="M 41.8 4.3 L 0.0 28.8 L 0.0 39.0 L 25.7 81.7 L 46.7 94.1 L 47.7 92.0 L 13.9 37.2 L 25.1 30.0 Z"/>
-    <path d="M 48.3 0.6 L 20.4 42.4 L 27.9 54.5 L 52.6 17.3 L 85.4 36.8 L 85.4 46.4 L 100.0 70.6 L 100.0 29.1 L 51.4 0.3 Z"/>
-</svg></div>
-            <div>
-                <div class="v75-dot-name">DOT</div>
-                <div class="v75-dot-sub">DESIGN, OPERAÇÃO E TECNOLOGIA</div>
-            </div>
-        </div>
-
-        <div class="v75-dot-divider"></div>
-
-        <p class="v75-dot-desc">Consultoria e engenharia de software focada em transformar operações industriais e empresariais com sistemas sob medida, interface intuitiva e infraestrutura confiável.</p>
-
-        <div class="v75-dot-pillars">
-            <span><i class="fa-solid fa-pen-ruler"></i> Design Funcional</span>
-            <span><i class="fa-solid fa-gears"></i> Operação Real</span>
-            <span><i class="fa-solid fa-server"></i> Tecnologia Sob Medida</span>
-        </div>
-    </div>
-
-    <!-- CARDS DOS RESPONSÁVEIS: PAULO HENRIQUE & ELIAS GABRIEL -->
-    <div class="v75-founders-grid">
-        <div class="v75-founder-card">
-                <div class="v75-founder-head">
-                    <div class="v75-avatar">PH</div>
-                    <div class="v75-founder-id">
-                        <div class="v75-founder-top">
-                            <h3>Paulo Henrique</h3>
-                            <span class="status-pill pill-info">ENGENHARIA & INFRA</span>
-                        </div>
-                        <p class="v75-founder-role">Co-fundador • Arquitetura de Software & Dados</p>
-                    </div>
-                </div>
-
-                <p class="v75-founder-bio">Responsável pela arquitetura técnica do Aether, modelagem de banco de dados, inteligência fiscal (Supply NF-e) e estruturação de servidores em nuvem.</p>
-
-                <ul class="v75-founder-list">
-                    <li><i class="fa-solid fa-check"></i><span><strong>Engenharia Web & Cloud:</strong> sistemas rápidos, seguros e preparados para escalar sem travamentos.</span></li>
-                    <li><i class="fa-solid fa-check"></i><span><strong>Inteligência de Dados:</strong> transformação de XMLs, custos e apontamentos em indicadores reais de margem.</span></li>
-                    <li><i class="fa-solid fa-check"></i><span><strong>Visão de Operação:</strong> atuação prática traduzindo dores da diretoria em regras claras no sistema.</span></li>
-                </ul>
-
-                <div class="v75-founder-tags">
-                    <span>Arquitetura Full-Stack</span><span>Dados & Supply NF-e</span><span>Cloud & Segurança</span>
-                </div>
-            </div>
-        <div class="v75-founder-card v75-founder-green">
-                <div class="v75-founder-head">
-                    <div class="v75-avatar avatar-green">EG</div>
-                    <div class="v75-founder-id">
-                        <div class="v75-founder-top">
-                            <h3>Elias Gabriel</h3>
-                            <span class="status-pill pill-ok">PRODUTO & OPERAÇÃO</span>
-                        </div>
-                        <p class="v75-founder-role">Co-fundador • Produto, Design & Implantação</p>
-                    </div>
-                </div>
-
-                <p class="v75-founder-bio">Responsável pelo design de experiência do Aether, mapeamento de fluxos operacionais e condução da implantação junto às equipes administrativas e de fábrica.</p>
-
-                <ul class="v75-founder-list">
-                    <li><i class="fa-solid fa-check"></i><span><strong>Design & Usabilidade (UX/UI):</strong> telas limpas e diretas para qualquer operador usar sem resistência.</span></li>
-                    <li><i class="fa-solid fa-check"></i><span><strong>Mapeamento de Processos:</strong> organização das rotinas de orçamento, OS, estoque e chão de fábrica.</span></li>
-                    <li><i class="fa-solid fa-check"></i><span><strong>Capacitação & Go-Live:</strong> treinamento prático por setor e acompanhamento próximo na virada.</span></li>
-                </ul>
-
-                <div class="v75-founder-tags">
-                    <span>Design UX/UI</span><span>Gestão de Processos</span><span>Implantação & Time</span>
-                </div>
-            </div>
-    </div>
-
-    <!-- FAIXA DE COMPROMISSO -->
-    <div class="v75-footer-strip">
-        <span><i class="fa-solid fa-handshake"></i> <strong>Sem intermediários comerciais:</strong> decisão técnica rápida e alinhamento direto com a diretoria da VETEC.</span>
-        <span class="v75-strip-right"><i class="fa-solid fa-shield-halved"></i> Parceiro de longo prazo</span>
-    </div>
-</section>
-
-
-    <script src="slides-config.js"></script>
-    <script src="script.js"></script>
 </body>
 </html>

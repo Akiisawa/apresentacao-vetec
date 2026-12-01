@@ -1,14 +1,3 @@
-// ============================================================================
-// CONFIGURAÇÃO CENTRAL DOS SLIDES — APRESENTAÇÃO VETEC ERP
-// ----------------------------------------------------------------------------
-// • ADICIONAR SLIDE: crie o .html (ou rode: node novo-slide.js "Nome")
-//   e adicione 1 linha na lista abaixo.
-// • REORDENAR: basta mover a linha para cima ou para baixo.
-// • ESCONDER SEM APAGAR: coloque hidden: true.
-// • O menu lateral (.side-nav), a seta da capa e as teclas ← / →
-//   se atualizam AUTOMATICAMENTE em todas as páginas!
-// ============================================================================
-
 window.SLIDES = [
     { file: 'index.html', label: 'DOT' },
     { file: 'slide-capa.html',                       label: 'Capa' },

@@ -7249,9 +7249,3 @@ body.dot-ready .dot81-reveal {
 #comparativo-erp .comparativo-aether i {
     color: var(--success-green);
 }
-
-#comparativo-erp .v6-support-footer {
-    width: 100%;
-    max-width: 1100px;
-    margin: 1rem auto 0;
-}

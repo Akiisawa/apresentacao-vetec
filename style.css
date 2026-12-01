@@ -7227,3 +7227,31 @@ body.dot-ready .dot81-reveal {
     .v87-opex-op { display: none; }
     .v87-opex-total { text-align: left; }
 }
+
+/* Comparativo de implantação */
+#comparativo-erp .v6-dual-panel {
+    align-items: start;
+}
+
+#comparativo-erp .comparativo-prateleira {
+    border-top-color: var(--danger-red);
+}
+
+#comparativo-erp .comparativo-prateleira .v6-mod-ico {
+    background: rgba(239, 68, 68, .12);
+    border-color: rgba(239, 68, 68, .28);
+}
+
+#comparativo-erp .comparativo-prateleira i {
+    color: var(--danger-red);
+}
+
+#comparativo-erp .comparativo-aether i {
+    color: var(--success-green);
+}
+
+#comparativo-erp .v6-support-footer {
+    width: 100%;
+    max-width: 1100px;
+    margin: 1rem auto 0;
+}

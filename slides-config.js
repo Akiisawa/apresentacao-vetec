@@ -13,6 +13,7 @@ window.SLIDES = [
     { file: 'slide-mobile.html', label: 'Gestão Mobile' },
     { file: 'slide-dispositivos.html', label: 'PC, Tablet & Celular' },
     { file: 'slide-6.html',                     label: 'Roadmap' },
+    { file: 'slide-comparativo-erp.html',       label: 'Comparativo ERP' },
     { file: 'slide-8.html',                     label: 'Investimento' },
     { file: 'slide-infra.html',                 label: 'Infraestrutura' },
     { file: 'slide-consultoria-capacitacao.html', label: 'Consultoria & Time' },
